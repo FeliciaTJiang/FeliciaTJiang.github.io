@@ -1,7 +1,7 @@
 main:
-  - title: "AI Drug Discovery Insights"
+  - title: "AI & Oncology Drug Insights"
     url: /insights/
-  - title: "AI Drug Discovery Insights (Chinese)"
+  - title: "AI & Oncology Drug Insights (Chinese)"
     url: /insights/chinese/
   - title: "Research"
     url: /#research-program
