@@ -1,23 +1,11 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-#
-# NOTE that only one of the CV options should be selected, the first is for the
-#      Markdown formatted page while the second is generated using JSON.
-
 main:
+  - title: "AI Drug Discovery Insights"
+    url: /insights/
+  - title: "AI Drug Discovery Insights (Chinese)"
+    url: /insights/chinese/
   - title: "Research"
     url: /#research-program
-  - title: "Agent3Diso"
-    url: /Agent3Diso/
-  - title: "3DisoGalaxy"
-    url: http://3disogalaxy.com/
-  - title: "3DisoDeepPF"
-    url: http://www.3disodeeppf.com/
   - title: "Publications"
     url: /publications/
   - title: "CV"
     url: /cv/
-    
