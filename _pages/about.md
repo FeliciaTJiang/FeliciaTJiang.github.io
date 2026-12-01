@@ -41,7 +41,7 @@ redirect_from: [/about/, /about.html]
 </section>
 
 <section class="research-section publication-section">
-  <div class="section-heading"><div><p class="eyebrow">PUBLICATIONS</p><h2>Selected academic record</h2></div><a href="/publications/">View publication pages →</a></div>
+  <div class="section-heading"><div><p class="eyebrow">PUBLICATIONS</p><h2>Three research papers</h2></div><a href="/publications/">View publication pages →</a></div>
 
   <article class="publication-row"><span class="pub-year">2026</span><div><span class="pub-type">bioRxiv · First author</span><h3>An isoform-centric, structure-aware framework for protein function prediction and evaluation, instantiated in 3DisoDeepPF</h3></div><a href="https://doi.org/10.64898/2026.04.24.720502">Preprint ↗</a></article>
 
@@ -49,11 +49,6 @@ redirect_from: [/about/, /about.html]
 
   <article class="publication-row"><span class="pub-year">2026</span><div><span class="pub-type">bioRxiv · First author</span><h3>Expanding Therapeutic Target Space from Genes to Disease-Relevant Molecular Forms with Agent3Diso</h3></div><a href="https://doi.org/10.64898/2026.10.21.760710">Preprint ↗</a></article>
 
-  <article class="publication-row"><span class="pub-year">2026</span><div><span class="pub-type">Advanced Science</span><h3>Cell-selective delivery of RIBOTACs via an anti-EGFR nanobody for pancreatic cancer treatment</h3></div><a href="https://doi.org/10.1002/advs.76575">Article ↗</a></article>
-
-  <article class="publication-row"><span class="pub-year">2024</span><div><span class="pub-type">IEEE BIBM · First author</span><h3>MetaGXplore: Integrating multi-omics data with graph convolutional networks for pan-cancer patient metastasis identification</h3></div><a href="https://doi.org/10.1109/BIBM62325.2024.10822439">Article ↗</a></article>
-
-  <article class="publication-row"><span class="pub-year">2021</span><div><span class="pub-type">Genome Biology and Evolution · First author</span><h3>Chromosomal-level genome assembly of a true bug, <em>Aspongopus chinensis</em> Dallas, 1851</h3></div><a href="https://doi.org/10.1093/gbe/evab232">Article ↗</a></article>
 </section>
 
 <section class="research-section research-section--compact">
