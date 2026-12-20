@@ -1,6 +1,6 @@
 #agent-reliability-article{--paper:#fff;--ink:#252b34;--muted:#59616b;--navy:#24466b;--rose:#a33e36;--line:#e7e0d4;--cream:#f7f1e6;--soft-blue:#eef4f8;--soft-green:#edf5ef;--serif:inherit;--sans:inherit;box-sizing:border-box}
 #agent-reliability-article *,#agent-reliability-article *::before,#agent-reliability-article *::after{box-sizing:border-box}
-#agent-reliability-article{max-width:820px;margin:0 auto;padding:0 0 72px;background:transparent;font-size:17px;line-height:1.78;overflow-wrap:break-word}
+#agent-reliability-article{max-width:820px;margin:0 auto;padding:36px 44px 72px;background:var(--paper);color:var(--ink);border-radius:16px;font-size:17px;line-height:1.78;overflow-wrap:break-word}
 #agent-reliability-article h1,#agent-reliability-article h2{font-family:inherit;font-weight:700;letter-spacing:-.025em;line-height:1.24;color:var(--navy)}
 #agent-reliability-article h1{font-size:clamp(34px,6vw,54px);margin:13px 0 18px}
 #agent-reliability-article h2{font-size:clamp(26px,4vw,35px);margin:46px 0 18px;padding-top:9px;border-top:1px solid var(--line)}
@@ -44,7 +44,7 @@
 #agent-reliability-article .refs{font-size:14px;line-height:1.65}
 #agent-reliability-article .refs li{margin:10px 0}
 #agent-reliability-article .note{color:var(--muted);font-size:13px;font-style:italic;margin-top:26px!important}
-@media(max-width:650px){#agent-reliability-article{padding:0 0 50px;font-size:16px;line-height:1.73}#agent-reliability-article .intro-box,#agent-reliability-article .contents,#agent-reliability-article .takeaway{padding:16px}#agent-reliability-article h2{margin-top:37px}#agent-reliability-article blockquote{font-size:19px}}
+@media(max-width:650px){#agent-reliability-article{padding:22px 18px 50px;font-size:16px;line-height:1.73}#agent-reliability-article .intro-box,#agent-reliability-article .contents,#agent-reliability-article .takeaway{padding:16px}#agent-reliability-article h2{margin-top:37px}#agent-reliability-article blockquote{font-size:19px}}
 @media print{body{background:white}#agent-reliability-article{max-width:none;padding:0}#agent-reliability-article figure{break-inside:avoid}#agent-reliability-article .contents{display:none}}
 html{scroll-behavior:smooth}
 #agent-reliability-article section[id]{scroll-margin-top:1.5rem}
