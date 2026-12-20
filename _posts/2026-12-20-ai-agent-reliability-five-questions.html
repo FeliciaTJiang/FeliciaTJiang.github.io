@@ -1,0 +1,274 @@
+---
+layout: single
+title: "Can You Trust an AI Agent? Start with These Five Questions"
+date: 2026-12-20
+insight_language: en
+permalink: /insights/ai-agent-reliability-five-questions/
+author_profile: true
+share: true
+excerpt: "A practical, evidence-informed guide to assessing the reliability of AI agents in biomedical research."
+description: "Five questions to ask before trusting an AI research agent, with documented failure cases and practical checks for researchers and developers."
+lang: en
+social_image: /images/ai-agent-reliability/00_cover.webp
+---
+<link rel="stylesheet" href="/assets/css/ai-agent-reliability.css">
+<div id="article-progress" aria-hidden="true"></div>
+<article id="agent-reliability-article">
+<p class="site-link"><a href="/insights/">← All insights</a> · <a href="/insights/ai-agents-in-biomedical-research/">Previous in this series</a></p>
+<header>
+<div class="kicker">AI Agents in Biomedicine · 04</div>
+
+<p class="subtitle">A practical guide to evaluating AI agents for biomedical and scientific research</p>
+<p class="metadata">Felicia Tao Jiang, PhD · December 20, 2026 · Approximately 10–12 minutes</p>
+<img class="hero" src="/images/ai-agent-reliability/00_cover.webp" width="2172" height="724" alt="A colorful watercolor illustration of a scientist and a small AI robot examining a research report.">
+</header>
+
+<div class="intro-box">
+<p><strong>Who is this for?</strong> Researchers, faculty, graduate students, and R&amp;D professionals in medicine, pharmacy, and the life sciences, as well as people developing and evaluating scientific agents. The principles are also relevant beyond biomedicine.</p>
+<p><strong>In one sentence:</strong> A result that matches your expectations is never sufficient evidence that a scientific finding is reliable.</p>
+</div>
+
+<section class="takeaway" aria-labelledby="takeaways">
+<h2 id="takeaways">Key takeaways</h2>
+<ol>
+<li>OpenScientist, reported in <em>Nature Medicine</em>, revealed real failures in research automation: treating missing results as negative, counting duplicate records as independent samples, and omitting an important statistical correction from its final report.</li>
+<li>Separate three questions: does the agent have the capability, did it execute the task reliably, and is the scientific finding itself supported? They are related but not interchangeable.</li>
+<li>Assess an agent through five dimensions: capability, correctness, verifiability, stability, and capability limits. Benchmark scores are only one source of evidence.</li>
+<li>Users should check an agent before, during, and after its work. Developers should evaluate the process, use meaningful controls, deliberately expose failure modes, and report limitations honestly.</li>
+<li>The more consequential the finding, the stronger the independent validation it deserves.</li>
+</ol>
+</section>
+
+<nav class="contents" aria-labelledby="contents-heading">
+<h2 id="contents-heading">In this article</h2>
+<ul>
+<li><a href="#opening">Opening: Three hours later, everything supports your hypothesis</a></li>
+<li><a href="#real-errors">01. Even leading research agents make mistakes</a></li>
+<li><a href="#three-questions">02. What are we actually evaluating?</a></li>
+<li><a href="#five-dimensions">03. Five questions that form the foundation of trust</a></li>
+<li><a href="#for-users">04. A practical guide for users</a></li>
+<li><a href="#for-developers">05. Five things developers should do</a></li>
+<li><a href="#final-thought">06. One action you can take today</a></li>
+<li><a href="#references">References and notes</a></li>
+</ul>
+</nav>
+
+<section id="opening">
+<h2>Three Hours Later, Everything Supports Your Hypothesis</h2>
+<p>Imagine spending several weeks developing a research idea that you genuinely believe is promising. You hand it over to an AI agent.</p>
+<p>Three hours later, it returns. The literature review is done. The data have been processed, the statistical analyses executed, and the figures look better than the ones you might have produced yourself. There is even a complete research report.</p>
+<p>And, best of all, <strong>every result seems to support your original hypothesis.</strong></p>
+<p>Would you use those results without further checking?</p>
+<p>What if the agent made a mistake during data processing? What if it chose an inappropriate statistical method? Or what if those seemingly convincing findings were merely patterns that happened to arise by chance?</p>
+<p>As AI agents move beyond answering questions and begin carrying out scientific tasks, learning to use them is no longer enough. We also need to learn how to evaluate them.</p>
+<blockquote>How do we know whether an AI agent is reliable?</blockquote>
+<p>To understand why this matters, let us begin with a real scientific example.</p>
+</section>
+
+<section id="real-errors">
+<h2><span class="section-number">01</span>Even Leading Research Agents Make Mistakes</h2>
+<p>On November 16, 2026, <em>Nature Medicine</em> published a study introducing OpenScientist, an open-source research agent that can search the literature, develop hypotheses, write code, analyze biomedical data, and produce research reports.<a class="ref" href="#ref-1">[1]</a></p>
+<p>What makes the paper particularly valuable is not just what the system can do. It is the fact that the authors explicitly documented where it went wrong.</p>
+<figure>
+<img src="/images/ai-agent-reliability/01_errors.webp" alt="Three OpenScientist failure modes: missing values treated as zero, duplicate records counted independently, and statistical corrections omitted from the final report." width="1672" height="941" loading="lazy" decoding="async">
+<figcaption>Three documented failure modes from the OpenScientist study. The table is a schematic, not real patient-level data.<a class="ref" href="#ref-1">[1]</a></figcaption>
+</figure>
+
+<h3>Mistake 1: Treating “unknown” as “negative”</h3>
+<p>The first mistake sounds surprisingly simple: treating an empty cell in a data table as zero.</p>
+<p>In a clinical dataset relating to Alzheimer's disease, OpenScientist initially interpreted records with missing amyloid PET results as amyloid-negative. But having no available test result and having a confirmed negative result are very different things.</p>
+<p>That seemingly small data-processing decision can affect everything that follows.</p>
+
+<h3>Mistake 2: Counting the same person twice</h3>
+<p>Duplicate records in the original dataset were treated as independent observations.</p>
+<p>Imagine surveying 100 people and accidentally counting some of their responses twice. Your charts might still look convincing, and your statistical output might still appear professional. But the underlying analysis would be compromised.</p>
+
+<h3>Mistake 3: Finding a pattern in randomized data</h3>
+<p>In a multiple myeloma case study, the investigators deliberately randomized the disease-stage labels, disrupting the true relationship between disease stage and gene expression. The shuffled dataset served as a <strong>randomized negative control</strong>.</p>
+<p>OpenScientist recognized that the data looked unusual: the signal was weaker, and biological trends were inconsistent. Yet it still reported some apparent signals that arose after randomization.</p>
+<p>More importantly, the agent had already performed Benjamini–Hochberg and Bonferroni multiple-testing corrections. These procedures account for the problem of chance findings when many statistical tests are performed. After correction, no differentially expressed genes remained significant in the randomized dataset.</p>
+<p><strong>But that critical result was omitted from the final report.</strong> This was both a statistical issue and a failure to report an analysis that had already been performed.<a class="ref" href="#ref-1">[1]</a></p>
+<p>It is important to be fair to the system. The first two mistakes occurred during early exploratory runs. Domain experts identified them, clarified the data-processing instructions, and refined the data. The paper presents the improved analysis.</p>
+<p>The more troubling issue is that without someone who understands the study design and original data, such errors may be difficult to detect.</p>
+<p>None of these failures means OpenScientist is without value. In the same study, the agent successfully conducted multiple biomedical analyses and rejected one of its own initially proposed hypotheses when external data did not support it.</p>
+<p><strong>Being able to abandon one's own hypothesis is an important scientific capability.</strong></p>
+
+<h3>How did the researchers uncover the errors?</h3>
+<p>They did not simply read the final report and decide that it sounded plausible. Across the case studies, they used several complementary approaches:</p>
+<ul>
+<li>Domain-expert assessment of analytical methods and scientific interpretations.</li>
+<li>Comparison with independently conducted human analyses.</li>
+<li>Inspection of preprocessing decisions, code, and intermediate outputs.</li>
+<li>Repeated runs to examine consistency.</li>
+<li>External datasets and randomized negative controls.</li>
+<li>A prespecified comparison in which an independent expert assessed anonymized reports from the human team and the AI agent.</li>
+</ul>
+<p>Some problems were identified because the researchers already understood the study design and data. But when we investigate a genuinely unexplored scientific question, nobody has an answer key.</p>
+<blockquote>A result that matches your expectations is not sufficient evidence that it is reliable.</blockquote>
+</section>
+
+<section id="three-questions">
+<h2><span class="section-number">02</span>What Are We Actually Evaluating?</h2>
+<p>Before discussing reliability, it helps to distinguish three questions.</p>
+<figure>
+<img src="/images/ai-agent-reliability/02_three_questions.webp" alt="Three independent questions: Can the AI agent do the task? Was the work done correctly? Is the finding supported by scientific evidence?" width="1672" height="941" loading="lazy" decoding="async">
+<figcaption>Capability, execution reliability, and the validity of a scientific finding are related but distinct.</figcaption>
+</figure>
+<ul>
+<li><strong>Capability:</strong> Can the agent carry out this type of scientific task?</li>
+<li><strong>Execution reliability:</strong> Does it process data and evidence correctly when doing the work?</li>
+<li><strong>Scientific validity:</strong> Is a particular finding backed by sufficient scientific evidence?</li>
+</ul>
+<p>An agent that is good at identifying potential drug targets will not necessarily identify an effective target every time. Conversely, if a hypothesis generated by an agent is not supported by later experiments, that does not automatically mean the agent is unreliable.</p>
+<p>Science is not about continually proving ourselves right. It is about proposing, testing, and refining hypotheses. Sometimes the most valuable result is discovering that the original hypothesis is wrong.</p>
+<p>If an agent conducts a rigorous analysis and appropriately rejects its own hypothesis when the evidence is insufficient, it may have performed the task well, even without producing the discovery we hoped for.</p>
+<p>What should particularly concern us is an incorrect method that happens to produce exactly the conclusion we wanted to hear.</p>
+</section>
+
+<section id="five-dimensions">
+<h2><span class="section-number">03</span>Five Questions That Form the Foundation of Trust</h2>
+<p>Drawing on recent research on scientific agents, I propose a simple framework that both users and developers can apply.</p>
+<figure>
+<img src="/images/ai-agent-reliability/03_five_dimensions.webp" alt="Five dimensions of AI agent reliability: capability, correctness, verifiability, stability, and limits." width="1672" height="941" loading="lazy" decoding="async">
+<figcaption>Five practical dimensions for assessing an AI agent. This is an evidence-informed framework, not a universal industry standard.</figcaption>
+</figure>
+<div class="question-grid">
+<div class="question"><h3>1. Capability: Can it actually do the task?</h3><p>Can it select and use appropriate tools to complete a real task, rather than simply answer questions about it?</p></div>
+<div class="question"><h3>2. Correctness: Does it get the work right?</h3><p>Are its data processing, analytical methods, cited evidence, and interpretations accurate and appropriate?</p></div>
+<div class="question"><h3>3. Verifiability: Can its work be checked?</h3><p>Can we trace its claims to original evidence, reproduce the analysis, and independently validate important findings?</p></div>
+<div class="question"><h3>4. Stability: Can it perform consistently?</h3><p>Does it maintain reasonable performance across repeated runs, different datasets, and unexpected circumstances?</p></div>
+<div class="question"><h3>5. Capability limits: Does it know when to stop?</h3><p>Can it recognize insufficient evidence, acknowledge mistakes, express uncertainty, and request human intervention when necessary?</p></div>
+</div>
+<p>Together, these five questions provide a foundation for evaluating trust.</p>
+
+<h3>How should we interpret a benchmark?</h3>
+<p>A benchmark is a standardized evaluation: researchers prepare a set of tasks, define scoring criteria, and compare the performance of different systems.</p>
+<p>It is rather like an examination. But doing well on an examination is not the same as performing reliably in the real world.</p>
+<figure>
+<img src="/images/ai-agent-reliability/04_benchmark.webp" alt="Questions to ask about benchmarks: Are tasks realistic, is the test set independent, are comparisons fair, and are failures and repeated tests reported?" width="1672" height="941" loading="lazy" decoding="async">
+<figcaption>Benchmark performance is informative only in the context of what and how the benchmark evaluates.</figcaption>
+</figure>
+<p>Biomni, reported in <em>Science</em> in 2026, evaluated biomedical capabilities across tasks such as causal-gene prioritization, drug repurposing, and microbiome analysis, alongside real-world case studies.<a class="ref" href="#ref-2">[2]</a></p>
+<p>The December 2026 AI4Sci-Bench preprint takes this idea further by evaluating end-to-end scientific analysis tasks contributed by researchers. Its evaluators rerun the agents' code and check the resulting outputs against expert-defined criteria. The study reports that advanced models still struggle with important scientific reasoning and analytical decisions.<a class="ref" href="#ref-8">[8]</a></p>
+<p>A benchmark's value depends not only on the final score but on the tasks it contains, the conditions under which they are evaluated, and whether the scoring rules are scientifically meaningful.</p>
+<p><strong>What the test measures matters more than the score.</strong> A knowledge test and a real research workflow measure different things. There is no single reliability score that applies to every agent, task, and use case.</p>
+</section>
+
+<section id="for-users">
+<h2><span class="section-number">04</span>A Practical Guide for Users: Before, During, and After</h2>
+<figure>
+<img src="/images/ai-agent-reliability/05_user_workflow.webp" alt="Before using an agent, review its evaluation and try small tasks. During use, audit the process and evidence. Afterward, reproduce critical analyses and validate major findings." width="1671" height="941" loading="lazy" decoding="async">
+<figcaption>Three practical stages for using AI agents responsibly in research.</figcaption>
+</figure>
+
+<h3>Before: Examine how the agent was evaluated</h3>
+<p>Rather than focusing exclusively on the benchmark score reported by developers, ask:</p>
+<ul>
+<li>Are the evaluation tasks relevant to the work I need to do?</li>
+<li>Does the benchmark test factual knowledge or the ability to execute real research workflows?</li>
+<li>Has the agent been compared with other agents, conventional methods, or appropriate human experts?</li>
+<li>Are there real-world demonstrations, independent evaluations, and documented failure cases?</li>
+</ul>
+<p>If you need an agent to analyze single-cell sequencing data, an excellent score on multiple-choice biology questions is insufficient. You need evidence that the agent can process and analyze real single-cell datasets correctly.</p>
+
+<h3>During: Ask for more than the final answer</h3>
+<p>Whenever possible, ask the agent to provide:</p>
+<ul>
+<li>The original data and references it used.</li>
+<li>The key steps in its analytical workflow, and why it selected them.</li>
+<li>The executed code and intermediate results.</li>
+<li><strong>Evidence that contradicts its current conclusion.</strong></li>
+<li>Unresolved questions, uncertainties, and methodological limitations.</li>
+</ul>
+<p>DeepEvidence, reported in <em>Nature Machine Intelligence</em> in 2026, constructs an evidence graph to make the retrieval, integration, and attribution of biomedical evidence easier to inspect.<a class="ref" href="#ref-3">[3]</a></p>
+<p>As users, we do not need explanations that merely sound convincing. We need evidence that genuinely supports those explanations.</p>
+<p>Try challenging an agent on a small task for which you already know the answer, or give it a dataset with a known problem, such as duplicate records. See whether it identifies the issue and appropriately flags uncertainty instead of proceeding blindly.</p>
+
+<h3>After: Independently validate important findings</h3>
+<p>A complete research report does not mean the research is complete. If an agent proposes an important finding, consider:</p>
+<ul>
+<li>Checking whether the cited publications actually support the specific claims.</li>
+<li>Rerunning critical analytical code.</li>
+<li>Using alternative methods and independent datasets.</li>
+<li>Requesting domain-expert review.</li>
+<li>Conducting appropriate experimental validation, where required.</li>
+</ul>
+<p>The Google Co-Scientist and Robin studies, published in <em>Nature</em> in 2026, took selected AI-generated hypotheses into laboratory experiments, obtaining additional evidence beyond the agents' own assessments.<a class="ref" href="#ref-4">[4]</a><a class="ref" href="#ref-5">[5]</a></p>
+<p>Of course, evidence from an <em>in vitro</em> experiment does not by itself establish clinical efficacy.</p>
+<blockquote>The more consequential the conclusion, the stronger the independent validation it deserves.</blockquote>
+</section>
+
+<section id="for-developers">
+<h2><span class="section-number">05</span>Five Things Developers Should Do</h2>
+<p>For developers, the real challenge is not proving that an agent is always right. It is providing users with sufficiently credible evidence about how and when it can be relied upon.</p>
+<figure>
+<img src="/images/ai-agent-reliability/06_developer_practices.webp" alt="Five essentials for developers: realistic tasks and independent test sets, fair comparisons, process auditing, error-exposing tests, and transparent reporting of failure cases." width="1672" height="941" loading="lazy" decoding="async">
+<figcaption>Evaluation should demonstrate both the agent's capabilities and its limitations.</figcaption>
+</figure>
+
+<h3>1. Build evaluations around real-world scientific tasks</h3>
+<p>If an agent is intended to support biomedical research, its evaluation should reflect real scientific workflows: data analysis, evidence synthesis, hypothesis testing, and interpretation, not only knowledge questions.</p>
+<p>Use test sets that are independent of the development and debugging process to reduce the risk of inflated performance through repeated exposure to evaluation tasks.</p>
+
+<h3>2. Establish fair and meaningful comparisons</h3>
+<p>What does the agent improve upon, and in what ways?</p>
+<p>In particular, a multi-agent system is not inherently more reliable because it contains more roles or a more complex workflow. Compare systems under reasonably matched model, tool, and resource conditions wherever possible. Demonstrate the additional value of the architecture while accounting for accuracy, efficiency, and cost.</p>
+
+<h3>3. Evaluate the process, not only the final answer</h3>
+<p>Getting the expected answer does not establish that the analytical method was sound.</p>
+<p>The Kosmos technical report, for example, used scientist review of individual statements in its generated reports, shifting the evaluation from the report as a whole to specific scientific claims.<a class="ref" href="#ref-6">[6]</a></p>
+<p>This is a valuable approach: assess not just whether the conclusion looks right, but whether the evidence and analytical decisions that support it stand up to scrutiny.</p>
+
+<h3>4. Design tests that deliberately expose errors</h3>
+<p>Include scenarios such as:</p>
+<ul>
+<li>Datasets containing missing values, duplicate records, or incorrect labels.</li>
+<li>Randomized negative controls.</li>
+<li>Evidence that contradicts the initial hypothesis.</li>
+<li>Tasks for which the available evidence cannot support a definitive answer.</li>
+<li>Multiple independent runs of the same task.</li>
+</ul>
+<p>DeltaScience, a preprint released in November 2026 and revised in December, evaluated real scientific problems across repeated independent trials. It found a meaningful difference between being able to solve a task occasionally and solving it consistently.<a class="ref" href="#ref-7">[7]</a></p>
+
+<h3>5. Disclose capability limits and failures honestly</h3>
+<p>A strong agent study should not showcase only its most successful cases. Developers should also describe conditions under which the system fails, areas that remain insufficiently evaluated, tasks that require human expertise, and high-risk situations in which autonomous operation may be inappropriate.</p>
+<p>This is particularly important when the research involves patient data, drug development, or clinical decisions. <strong>Helping users understand the limitations of a system is part of earning their trust.</strong></p>
+</section>
+
+<section id="final-thought">
+<h2><span class="section-number">06</span>One Action You Can Take Today</h2>
+<p>I believe the real value of AI agents is not that they decide what is scientifically true on our behalf. It is that they help us explore the unknown more efficiently: reading more literature, analyzing more data, examining more possibilities, and identifying questions we might otherwise have overlooked.</p>
+<p>But the foundation of science remains respect for evidence.</p>
+<p>A trustworthy agent does not have to be infallible. Its capabilities and limitations should be understandable, its work should be inspectable, its key findings should be independently verifiable, and its errors should be detectable and correctable.</p>
+<blockquote>AI agents can change how we conduct research, but they cannot change the standards by which we validate scientific conclusions.</blockquote>
+<p>Here is one practical step you can take today. The next time an AI agent delivers an impressive research report, do not start by reading the conclusion. Ask it this:</p>
+<div class="prompt"><span class="prompt-label">A practical prompt</span>“List every analysis you ran, especially those omitted from the report and evidence that contradicts the conclusion.”</div>
+<figure>
+<img src="/images/ai-agent-reliability/07_practical_prompt.webp" alt="A reminder to ask an AI agent to list all analyses, especially omitted analyses and counterevidence, before trusting its report." width="1672" height="941" loading="lazy" decoding="async">
+<figcaption>A small but useful step toward making scientific work more auditable.</figcaption>
+</figure>
+<p>If it can provide that information, you have a starting point for verification, not a guarantee of reliability. Check the underlying evidence before accepting the conclusion.</p>
+</section>
+
+<section id="references" class="refs">
+<h2>References and Notes</h2>
+<h3>Peer-reviewed studies</h3>
+<ol>
+<li id="ref-1">Roberts KF, et al. An open agentic AI co-scientist for clinical and biomedical discovery. <em>Nature Medicine</em> (2026). <a href="https://doi.org/10.1038/s41591-026-04808-6" target="_blank" rel="noopener noreferrer">doi:10.1038/s41591-026-04808-6</a></li>
+<li id="ref-2">Huang K, et al. Autonomous biomedical research with an artificial intelligence agent. <em>Science</em> (2026). <a href="https://doi.org/10.1126/science.adz4351" target="_blank" rel="noopener noreferrer">doi:10.1126/science.adz4351</a></li>
+<li id="ref-3">Wang Z, et al. Empowering biomedical evidence exploration and synthesis with deep knowledge graph research. <em>Nature Machine Intelligence</em> (2026). <a href="https://doi.org/10.1038/s42256-026-01266-0" target="_blank" rel="noopener noreferrer">doi:10.1038/s42256-026-01266-0</a></li>
+<li id="ref-4">Gottweis J, et al. Accelerating scientific discovery with Co-Scientist. <em>Nature</em> (2026). <a href="https://doi.org/10.1038/s41586-026-10644-y" target="_blank" rel="noopener noreferrer">doi:10.1038/s41586-026-10644-y</a></li>
+<li id="ref-5">Ghareeb AE, et al. A multi-agent system for automating scientific discovery. <em>Nature</em> (2026). <a href="https://doi.org/10.1038/s41586-026-10652-y" target="_blank" rel="noopener noreferrer">doi:10.1038/s41586-026-10652-y</a></li>
+</ol>
+<h3>Preprints and technical reports</h3>
+<ol start="6">
+<li id="ref-6">Mitchener L, et al. Kosmos: An AI Scientist for Autonomous Discovery (2025). <a href="https://arxiv.org/abs/2511.02824" target="_blank" rel="noopener noreferrer">arXiv:2511.02824</a>.</li>
+<li id="ref-7">Xu M, et al. DeltaScience: Benchmarking AI Agents on Real Scientific Problems (November 2026; revised December 2026). <a href="https://arxiv.org/abs/2611.35868" target="_blank" rel="noopener noreferrer">arXiv:2611.35868</a>.</li>
+<li id="ref-8">Luo G, et al. AI4Sci-Bench: End-To-End Science Tasks for AI Agents (December 8, 2026). <a href="https://arxiv.org/abs/2612.13502" target="_blank" rel="noopener noreferrer">arXiv:2612.13502</a>.</li>
+</ol>
+<p class="note">This article draws on research available as of December 19, 2026. The five-question reliability framework is my practical synthesis of the cited research, not an established universal evaluation standard. The three OpenScientist examples come from the paper's descriptions of exploratory runs, limitations, and failure modes. Preprints and technical reports are distinguished from peer-reviewed studies. The illustrations are original educational graphics, not figures reproduced from the cited papers.</p>
+</section>
+</article>
+<script>
+(function(){var bar=document.getElementById('article-progress'),article=document.getElementById('agent-reliability-article');if(!bar||!article)return;var pending=false;function update(){var top=article.getBoundingClientRect().top+window.scrollY;var span=Math.max(1,article.offsetHeight-window.innerHeight);var progress=Math.max(0,Math.min(1,(window.scrollY-top)/span));bar.style.transform='scaleX('+progress+')';pending=false}window.addEventListener('scroll',function(){if(!pending){pending=true;requestAnimationFrame(update)}},{passive:true});window.addEventListener('resize',update);update()})();
+</script>
