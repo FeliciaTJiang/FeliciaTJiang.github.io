@@ -1,0 +1,448 @@
+---
+layout: single
+title: "AI Agent 入门篇：从零开始，让 AI 帮你做科研"
+date: 2026-12-22 12:00:00 +0800
+insight_language: zh
+permalink: /insights/ai-agent-101-zh/
+author_profile: true
+share: true
+excerpt: "从零开始学习用 AI Agent 完成第一个科研任务。"
+lang: zh-CN
+social_image: /images/ai-agent-101/zh/00.webp
+---
+<link rel="stylesheet" href="/assets/css/ai-agent-101.css">
+<article class="agent-101" lang="zh-CN"><div class="article-links"><a href="/insights-chinese/">← 返回中文文章</a> · <a href="/insights/ai-agent-101/">English version</a></div><nav class="article-toc" aria-label="本文目录"><strong>本文目录</strong><ol><li><a href="#01第一次使用-ai-agent应该选什么工具">01｜第一次使用 AI Agent，应该选什么工具？</a></li><li><a href="#02如何安装并使用你的第一个-agent">02｜如何安装并使用你的第一个 Agent？</a></li><li><a href="#03怎样让-agent-看见你电脑里的科研文件">03｜怎样让 Agent 看见你电脑里的科研文件？</a></li><li><a href="#04完成第一次真正的实验数据分析">04｜完成第一次真正的实验数据分析</a></li><li><a href="#05不会写-prompt怎样让-ai-帮自己使用-agent">05｜不会写 Prompt，怎样让 AI 帮自己使用 Agent？</a></li><li><a href="#06结果不是我想要的怎样让-agent-把它改好">06｜结果不是我想要的，怎样让 Agent 把它改好？</a></li><li><a href="#07怎样判断-agent-做出来的结果是否正确">07｜怎样判断 Agent 做出来的结果是否正确？</a></li><li><a href="#写在入门篇的最后">写在入门篇的最后</a></li></ol></nav>
+<p><img fetchpriority="high" src="/images/ai-agent-101/zh/00.webp" alt="封面｜AI Agent 入门篇" /></p>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/zh/01.webp" alt="七步学习路线图" /></p>
+<p>下载了几十篇论文，要一篇篇读、一篇篇整理。</p>
+<p>做完一轮实验，攒了好几张 Excel 表，要算、要画图。</p>
+<p>想分析一个公开数据集，打开文件夹，又不知道从哪儿下手。</p>
+<p>做生物医药科研，缺的往往不是想法，是时间，是把想法变成结果的那只手。</p>
+<p>以前我们问 AI：“这段代码怎么写？”它给你答案，剩下的还是你自己干：打开软件、复制代码、跑起来、改报错。</p>
+<p>现在可以直接说：“帮我读数据、算结果、画图，做完交给我检查。”</p>
+<p>这就是 AI Agent（智能体）带来的变化：<strong>从给你答案，到替你把活干完。</strong></p>
+<p>这组文章从最简单的地方讲起。不需要学过编程，会用浏览器和 Excel 就够。我们不讲复杂概念，只做一件事：先让 AI 帮你完成一件真实的科研小事。</p>
+<hr />
+<h2 id="01第一次使用-ai-agent应该选什么工具">01｜第一次使用 AI Agent，应该选什么工具？</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/zh/02.webp" alt="AI 顾问与 AI Agent" /></p>
+<h3 id="先弄明白你需要的是一个顾问还是一个执行助手">先弄明白：你需要的是一个顾问，还是一个执行助手？</h3>
+<p>先举个例子。</p>
+<p>一组细胞实验做完，手里一张 Excel 表，想算两组平均值，再画张图。</p>
+<p>问 AI：“这些数据该怎么分析？”它会讲方法，甚至给你一段代码。然后呢？打开软件、复制代码、运行、处理报错——还是你自己的活。</p>
+<p>换成能执行任务的 Agent，就可以试着让它读文件、算数、画图、存结果，最后告诉你它做了什么。</p>
+<p><strong>差别只有一句：一个帮你想清楚，一个帮你做出来。</strong></p>
+<p>为了方便理解，我们把它们叫作「顾问」和「执行助手」。这不是对产品的严格分类，同一款软件往往两种能力都有。真正要紧的是：你用的是哪个功能，它有没有完成这件事所需的工具和权限。</p>
+<h3 id="国内外有哪些工具可以选择">国内外有哪些工具可以选择？</h3>
+<p>先记住三种用途就够了。真的不用把十几款软件都装一遍。</p>
+<table>
+<thead>
+<tr class="header">
+<th>你希望完成的工作</th>
+<th>国内工具</th>
+<th>海外支持地区的工具</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>讨论科研问题、梳理思路、帮你写指令</td>
+<td>DeepSeek、Kimi 普通对话</td>
+<td>ChatGPT、Claude</td>
+</tr>
+<tr class="even">
+<td>在网页中完成资料整理、文档与表格分析</td>
+<td>Kimi Agent</td>
+<td>ChatGPT 中具备相应执行能力的功能、Claude 的相关工作功能</td>
+</tr>
+<tr class="odd">
+<td>直接处理电脑里的科研文件与数据</td>
+<td>腾讯 WorkBuddy、Kimi Work 桌面端</td>
+<td>ChatGPT 桌面端、Claude Cowork；偏代码与计算的任务可用 Codex、Claude Code</td>
+</tr>
+</tbody>
+</table>
+<p><strong>这张表不是模型排名</strong>，只是用途相近的替代选择。功能、权限、可用范围会变，以各产品当期说明为准。</p>
+<h3 id="网页版和桌面版应该选哪一个">网页版和桌面版，应该选哪一个？</h3>
+<p>只是聊思路、查资料，或者处理一两个能上传的文件——网页版够了。</p>
+<p>但科研很少只有一份文件。一个课题目录里，往往同时躺着原始数据、文献、代码、表格和图片。想让 Agent 在这个目录里连续读取、分析、修改、保存，桌面版更省事：不用每次重新上传，也不用手忙脚乱把结果下载回来。</p>
+<p>一句提醒：<strong>装了桌面版 ≠ 完全离线，≠ 文件一定不上传云端。</strong> 涉及患者信息、受限数据、未发表材料，先按机构的数据规定和产品隐私政策来。入门练习，一律用公开或虚构资料。</p>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-01.webp" alt="Kimi Agent 网页入口（官方帮助中心截图）" /></p>
+<p><em>图：Kimi Agent 网页端，来源：<a href="https://www.kimi.com/help/agent/agent-overview">Kimi 官方帮助中心</a>。截图中的模型名称可能随版本更新。</em></p>
+<h3 id="给初学者的几种搭配">给初学者的几种搭配</h3>
+<p>在国内，先打开 <a href="https://chat.deepseek.com/">DeepSeek 网页版</a> 当「顾问」，随时能聊。然后二选一：</p>
+<ul>
+<li><strong>不想装软件：</strong> 打开 <a href="https://www.kimi.com/?agent=1">Kimi Agent 网页版</a>，先练习上传表格、整理文献或生成文件。</li>
+<li><strong>想直接处理电脑上的科研文件：</strong> 在 <a href="https://www.workbuddy.cn/">WorkBuddy</a> 和 <a href="https://www.kimi.com/products/kimi-work">Kimi Work</a> 中选择一个桌面工具。</li>
+</ul>
+<p>后面的具体操作以 WorkBuddy 示范，只因为我用过它，不代表它更好。Kimi Work 同样能处理本地文件、管项目、做数据分析。两款工具我还没用同一组任务横向测过，<strong>谁更合适，现在下结论太早</strong>。</p>
+<p>在官方支持的海外地区，日常讨论用 <a href="https://chatgpt.com/">ChatGPT</a> 或 <a href="https://claude.ai/">Claude</a>；要真动手，再切到有对应权限的功能或桌面工具。</p>
+<h3 id="需要花多少钱">需要花多少钱？</h3>
+<p>先用免费或体验额度。跑完一轮练习，再谈钱。</p>
+<p>国内公开订阅说明（截至 2026 年 12 月 21 日核对）：</p>
+<table>
+<thead>
+<tr class="header">
+<th>产品</th>
+<th>获取或付费情况</th>
+<th>需要注意</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DeepSeek</td>
+<td>官方提供免费的对话体验</td>
+<td>免费对话不等于所有执行功能都无限使用</td>
+</tr>
+<tr class="even">
+<td>WorkBuddy</td>
+<td>体验版免费，每月基础 500 积分；标准版单月 99 元、连续包月 70 元</td>
+<td>不同任务和模型消耗的积分不同</td>
+</tr>
+<tr class="odd">
+<td>Kimi</td>
+<td>国内 Go 连续包月 49 元，Plus 99 元，Pro 199 元</td>
+<td>Agent 与多个会员功能共享额度；Go 不含 Kimi Code 和 Agent 集群，Kimi Work 可用权益及余额以实际账号页面为准</td>
+</tr>
+</tbody>
+</table>
+<p>来源：<a href="https://www.deepseek.com/zh/download/">DeepSeek 官方下载页</a>、<a href="https://www.workbuddy.cn/docs/workbuddy/Pricing">WorkBuddy 定价详情</a>、<a href="https://www.kimi.com/help/membership/membership-overview">Kimi 会员权益与价格</a>。</p>
+<p>Kimi 最低档标价更低，但<strong>积分和共享额度不是一回事</strong>，没法直接比谁更耐用。</p>
+<p>对新手来说，模型排名没那么重要。找一款能把任务做完、结果找得到、过程看得懂的，就够了。</p>
+<p>下一篇，从下载安装到发出第一句话。</p>
+<hr />
+<h2 id="02如何安装并使用你的第一个-agent">02｜如何安装并使用你的第一个 Agent？</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/zh/03.webp" alt="开始第一个任务" /></p>
+<h3 id="不安装软件也能先体验一次">不安装软件，也能先体验一次</h3>
+<p>还在挑工具？先别装，打开 <a href="https://www.kimi.com/?agent=1">Kimi Agent</a>，按页面提示登录，直接在输入框里说一个小任务。比如：</p>
+<blockquote>
+<p>请以 PubMed 为主要来源，帮我整理五篇有关可变剪接与蛋白质功能的研究文献。列出题目、年份、期刊、PMID 和原始链接。如果无法确认某一篇文章，请明确告诉我，不要编造。</p>
+</blockquote>
+<p>看三件事：它有没有真去检索、有没有展示执行过程、有没有给出可核查的链接或能下载的结果文件。再点开一两篇原文对一对。</p>
+<p><strong>这就是你第一次把科研任务交给 Agent。</strong></p>
+<p>想让它接着操作电脑里的文件，再装桌面版。</p>
+<h3 id="安装-workbuddy">安装 WorkBuddy</h3>
+<ol type="1">
+<li>打开 <a href="https://www.workbuddy.cn/">WorkBuddy 官网</a>，找到下载入口。</li>
+<li>按电脑系统选 Windows 或 macOS 版本；其他系统查官方安装指南。</li>
+<li>下载完，在「下载」文件夹里找到安装文件，双击打开。</li>
+<li>按引导走完。Windows 一般保留默认选项，Mac 照提示完成。</li>
+<li>打开软件点登录；跳到浏览器就登录完再切回来。</li>
+</ol>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-02.webp" alt="WorkBuddy 官方下载界面" /></p>
+<p><em>图：下载与安装入口。来源：<a href="https://www.workbuddy.cn/docs/workbuddy/FirstTask">WorkBuddy 官方首次任务教程</a>。</em></p>
+<p>打开软件，点「新建任务」，发出第一句话：</p>
+<blockquote>
+<p>我是一名刚开始使用 AI Agent 的生物医药科研人员。请用简单的中文介绍一下，你可以怎样帮助我整理文献、处理实验数据和完成基础分析。</p>
+</blockquote>
+<p>这次不为得到多厉害的回答，只为认路：<strong>新建任务、输入框、发送按钮、结果显示在哪儿</strong>。</p>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-03.webp" alt="WorkBuddy 新建任务界面（官方截图）" /></p>
+<p><em>图：新建任务入口。来源：<a href="https://www.workbuddy.cn/docs/workbuddy/FirstTask">WorkBuddy 官方首次任务教程</a>。</em></p>
+<p>右侧结果区用来看成果；生成了文件，从「查看所有产物」进去打开。第一句话只有文字、没有文件，很正常。</p>
+<h3 id="如果你选择-kimi-work">如果你选择 Kimi Work</h3>
+<ol type="1">
+<li>访问 <a href="https://www.kimi.com/products/kimi-work">Kimi Work 下载页</a>，选对应系统的版本。</li>
+<li>安装，用 Kimi 账号登录。</li>
+<li>进入桌面端的 Work 功能，先发上面同一句话。</li>
+<li>下一篇教大家选工作文件夹；权限先留默认或手动批准，<strong>别开全自动</strong>。</li>
+</ol>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-04.webp" alt="Kimi Work 桌面端界面（官方入门指南截图）" /></p>
+<p><em>图：Kimi Work 的工作界面和设置入口。来源：<a href="https://www.kimi.com/academy/kimi-work-getting-started">Kimi Work 官方入门指南</a>。只参考操作入口，不要照图开启全自动权限。</em></p>
+<p>这一阶段，不用配密钥、不用学命令行、不用装编程环境。<strong>打开软件，说上一句话，就算过关。</strong></p>
+<p>卡住了？先确认下载的版本和系统对得上。遇到系统安全提示，核实安装包确实来自官网，按正规指引处理——不要顺手把系统安全设置关掉。</p>
+<hr />
+<h2 id="03怎样让-agent-看见你电脑里的科研文件">03｜怎样让 Agent 看见你电脑里的科研文件？</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/zh/04.webp" alt="给 Agent 一个工作空间" /></p>
+<p>把一张细胞实验表格放在桌面，Agent 不会自动知道它叫什么、在哪儿。装到了你的电脑上，也不等于它有权翻你所有的文件。</p>
+<p><strong>先给它划一块地方。</strong></p>
+<h3 id="第一步在桌面建一个小型科研目录">第一步：在桌面建一个小型科研目录</h3>
+<p>桌面空白处右键 → 新建文件夹（Mac/Linux 用各自的文件管理器），命名「AI Agent 学习」。双击打开，再建两个子文件夹：</p>
+<pre><code>AI Agent 学习/
+├── 输入文件/    放需要处理的原始资料副本
+└── 输出结果/    放新生成的表格、图片和代码</code></pre>
+<p>以后换任务，照这个结构来就行：文献、实验数据、公开组学数据各建各的文件夹，别混在一起。</p>
+<h3 id="第二步告诉桌面-agent-这个文件夹在哪里">第二步：告诉桌面 Agent 这个文件夹在哪里</h3>
+<p><strong>WorkBuddy：</strong></p>
+<p>新建任务时，从分组选择器新建分组（比如「入门练习」）→ 进入分组设置 → 找到「关联电脑上的文件夹」→ 选「AI Agent 学习」保存。第一个关联的文件夹通常就是「主要」文件夹。</p>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-05.webp" alt="WorkBuddy 关联电脑文件夹的界面（官方截图）" /></p>
+<p><em>图：为分组关联本地文件夹。来源：<a href="https://www.workbuddy.cn/docs/workbuddy/Task-Management">WorkBuddy 任务管理</a>。</em></p>
+<p><strong>Kimi Work：</strong></p>
+<p>桌面端新建项目 → 关联已有的「AI Agent 学习」文件夹 → 进项目再发任务。之后都用这个项目当工作空间。详见<a href="https://www.kimi.com/academy/kimi-work-getting-started">Kimi Work 官方入门指南</a>。</p>
+<p><strong>Kimi Agent 网页版：</strong></p>
+<p>不用关联目录。网页上传文件 → 做完下载结果 → 手动放进「输出结果」。后文涉及本地路径的指令，改成「请读取我上传的文件，并提供可下载的结果」即可。</p>
+<h3 id="第三步确认它可以访问练习目录">第三步：确认它可以访问练习目录</h3>
+<p>桌面端发这一句：</p>
+<blockquote>
+<p>请在当前工作文件夹里的“输出结果”中创建一个文本文件，文件内容为“工作空间测试成功”。不要修改其他文件。完成后告诉我这个文件的完整保存位置。</p>
+</blockquote>
+<p>然后去桌面「AI Agent 学习/输出结果」亲眼看看：文件在不在？内容对不对？</p>
+<p>没出现，别急着往下做分析，先回头查目录选对了没有。</p>
+<p>网页版就让它给一份可下载的文本文件，再自己存进「输出结果」。</p>
+<h3 id="关于文件权限先养成三个习惯">关于文件权限，先养成三个习惯</h3>
+<p><strong>一，别授权整个硬盘。</strong> 只给这次任务真正要用的那个文件夹。</p>
+<p><strong>二，别开完全访问／全自动。</strong> WorkBuddy 保持「默认权限」，Kimi Work 用默认或手动批准。弹出确认时先读清楚：它要做什么、碰哪个文件？看不懂就暂停、问。</p>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-06.webp" alt="WorkBuddy 权限设置（官方截图）" /></p>
+<p><em>图：WorkBuddy 的权限选择入口。来源：<a href="https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Permission-Modes">默认权限与安全沙箱</a>。默认权限并不是绝对的隔离保障。</em></p>
+<p><strong>三，原始数据单独存放。</strong> 重要资料先复制一份再处理。未经合规确认，不上传患者信息、未公开的敏感数据或实验室保密文件。</p>
+<p>到这里，你有了一个能独立练习的小型科研目录。</p>
+<hr />
+<h2 id="04完成第一次真正的实验数据分析">04｜完成第一次真正的实验数据分析</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/zh/05.webp" alt="第一次数据分析：模拟数据" /></p>
+<p>做一次最简单的生物医学数据分析。</p>
+<p>先不用真实数据。下面的数字全是编的，好处是：<strong>你事先就知道答案</strong>，AI 算错了你一眼能看出来。</p>
+<h3 id="准备一张表格">准备一张表格</h3>
+<p>打开 Excel 或 WPS，把这组模拟细胞实验数据敲进去：</p>
+<table>
+<thead>
+<tr class="header">
+<th>样本编号</th>
+<th>实验分组</th>
+<th style="text-align: right;">测量值（任意单位）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>S1</td>
+<td>Control</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td>S2</td>
+<td>Control</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr class="odd">
+<td>S3</td>
+<td>Control</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="even">
+<td>S4</td>
+<td>Treatment</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="odd">
+<td>S5</td>
+<td>Treatment</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="even">
+<td>S6</td>
+<td>Treatment</td>
+<td style="text-align: right;">6</td>
+</tr>
+</tbody>
+</table>
+<p>存成 <code>模拟细胞实验.xlsx</code>，放进「输入文件」。</p>
+<p>两个分组，每组三条记录。只算样本数和平均值，画一张简单的图。<strong>不做显著性检验，也不推断任何生物学效果。</strong></p>
+<h3 id="把任务交给-agent">把任务交给 Agent</h3>
+<p>在 WorkBuddy 或 Kimi Work 的练习项目里新建任务，复制这段：</p>
+<blockquote>
+<p>请读取输入文件夹中的模拟细胞实验.xlsx。按照实验分组计算每组的样本数量和平均测量值，制作一张分组平均值柱状图。</p>
+<p>请把结果表、图和你实际使用的分析代码（或能核查的计算步骤）保存到输出结果文件夹中。不要改变原始表格。暂时不要做任何统计显著性检验，也不要推断生物学结论。</p>
+<p>完成后请说明实际执行了哪些步骤，以及结果文件分别保存在哪里。</p>
+</blockquote>
+<p>网页版读者先上传表格，把「保存到输出结果文件夹」换成「提供可下载的结果文件」。一次只能交一份文件的话，先做结果表，再单独生成图和分析说明——<strong>两次务必用同一份数据</strong>。</p>
+<p>发送后盯一眼：它是真的读了文件、算了数、交了表格和图，还是只给你看一段文字？</p>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-07.webp" alt="WorkBuddy 查看任务结果（官方截图）" /></p>
+<p><em>图：查看任务成果的方法。来源：<a href="https://www.workbuddy.cn/docs/workbuddy/FirstTask">WorkBuddy 官方首次任务教程</a>。该图为官方产品示例，不是本练习的实测截图。</em></p>
+<h3 id="得到结果以后请亲自检查一次">得到结果以后，请亲自检查一次</h3>
+<p>预期结果如下：</p>
+<table>
+<thead>
+<tr class="header">
+<th>分组</th>
+<th style="text-align: right;">样本数量</th>
+<th style="text-align: right;">平均测量值</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Control</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr class="even">
+<td>Treatment</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">5</td>
+</tr>
+</tbody>
+</table>
+<p>为什么是 20 和 5？（10＋20＋30）÷3，（4＋5＋6）÷3，手算一下就清楚。</p>
+<p>打开它保存的表格，核对三件事：</p>
+<ul>
+<li>两组的样本数是不是都是 3？</li>
+<li>平均值是不是 20 和 5？图跟表对得上吗？</li>
+<li>再打开原始 Excel，六条数据还是原样吗？</li>
+</ul>
+<p>对不上，别为了「看起来完成了」硬往下走。回到同一个对话，发一句：“你得到的平均值和我的手工计算不一致，请从原始数据重新算一遍，并告诉我问题出现在哪里。”</p>
+<p><strong>任务完成，不看 Agent 说没说完成，看你能不能确认它到底算出了什么。</strong></p>
+<p>真实研究里，平均值远远不够：生物学重复与技术重复、误差怎么表达、统计方法和实验设计，都得考虑。这一课只练任务执行和验证，<strong>别把教学示例当科学发现</strong>。</p>
+<p>做药学或临床研究，把这张表换成虚构的化合物属性表、公开试验信息表或无敏感信息的样例数据也行。<strong>先把读取、计算、输出、核对这四步走顺，再慢慢加难度。</strong></p>
+<hr />
+<h2 id="05不会写-prompt怎样让-ai-帮自己使用-agent">05｜不会写 Prompt，怎样让 AI 帮自己使用 Agent？</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/zh/06.webp" alt="不会写 Prompt？让 AI 帮你" /></p>
+<p>「是不是得会写很专业的提示词，才能用好 AI？」</p>
+<p>不用。Prompt 就是你发给 AI 的那段话。说得不够清楚也没关系，<strong>不用背模板</strong>。</p>
+<p>我自己常用的办法很朴素：先找一个 AI 把需求聊清楚，再让另一个 Agent 去干活。</p>
+<h3 id="先用大白话说出你想做的事情">先用大白话说出你想做的事情</h3>
+<p>打开 DeepSeek（Kimi、ChatGPT、Claude 的普通对话也行），发这段：</p>
+<blockquote>
+<p>我正在学习使用 AI Agent。我想完成的科研任务是：［用自己的话描述任务］。</p>
+<p>请帮我把它整理成一段可以直接交给 Agent 的指令。先确认我有哪些数据、最终想得到什么、哪些地方不允许随意更改，以及怎样判断结果是否正确。</p>
+<p>如果我的需求还有重要的模糊之处，请先问我，不要替我作出重要的科研决定。</p>
+</blockquote>
+<p>比如你脑子里只有一句「我想对比两组细胞实验数据，画个结果」，照原样填进去就行。</p>
+<p>它多半会反问：文件什么格式？每组多少条？实验怎么设计的？要表还是要图？做不做显著性检验？</p>
+<p>会答的照实答，不会就说「不知道，先帮我解释」。<strong>涉及分组、剔除数据、统计方法，别甩一句「你自己决定」。</strong></p>
+<p>工具支持语音就直接说，想法乱的时候尤其好用。<strong>没人要求你一开口就是一段完美文字。</strong></p>
+<h3 id="把整理后的指令交给执行助手">把整理后的指令交给执行助手</h3>
+<p>读一遍它写好的指令，确认跟你想的一致，再复制到 WorkBuddy、Kimi Work 或其他能执行任务的工具里。</p>
+<p>先做小任务，再往外扩。</p>
+<p>很多「Agent 不会做」，其实是<strong>它和你对同一个问题的理解不一样</strong>。</p>
+<p>所以这句话，值得记下来：</p>
+<blockquote>
+<p>请先用自己的话复述你理解的任务，并说明准备怎样完成。如果有重要问题还没有确定，请先向我提问；等我确认之后再执行。</p>
+</blockquote>
+<p><strong>一句话：先让它复述，再让它动手。</strong> 这就是意图对齐——不用先啃工程术语，多聊一轮，方向就少偏一次。</p>
+<hr />
+<h2 id="06结果不是我想要的怎样让-agent-把它改好">06｜结果不是我想要的，怎样让 Agent 把它改好？</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/zh/07.webp" alt="结果不满意？继续修改" /></p>
+<p>第一次结果不理想，太正常了。</p>
+<p>我们自己也要反复改分析、核结果、调图片。用 Agent 一样。<strong>别一次失败就换工具，也不用每次把整个课题重讲一遍。</strong></p>
+<p>回到刚才那张模拟表，在同一个任务里接着发：</p>
+<blockquote>
+<p>请在原来结果表中增加每组的样本数和标准差，并重新制作图表。请明确写出标准差的计算方式，保留原始数据和已有结果版本。除了这两项修改，不要改变其他分析规则。</p>
+</blockquote>
+<p>提了新要求，但没放口子让它重新分组或改原始数据。改完再核一遍：数据表、样本数、图表对不对得上？标准差可以手算，也可以用 Excel 复核。</p>
+<h3 id="遇到问题时可以这样跟它说">遇到问题时，可以这样跟它说</h3>
+<table>
+<thead>
+<tr class="header">
+<th>当你遇到这种情况</th>
+<th>可以直接发送的话</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>不知道它是否理解我的意思</td>
+<td>请先复述我的需求。</td>
+</tr>
+<tr class="even">
+<td>不清楚它准备怎么分析</td>
+<td>请列出操作步骤，等我确认后再开始。</td>
+</tr>
+<tr class="odd">
+<td>它完全做偏了</td>
+<td>暂停执行。我重新解释一下研究问题。</td>
+</tr>
+<tr class="even">
+<td>找不到结果文件</td>
+<td>请告诉我生成文件的完整保存位置。</td>
+</tr>
+<tr class="odd">
+<td>运行失败或者报错</td>
+<td>请说明错误原因和实际修改内容，尝试修复后重新运行。</td>
+</tr>
+<tr class="even">
+<td>计算结果和预期不一致</td>
+<td>请从原始数据重新计算，展示计算步骤和不一致之处。</td>
+</tr>
+<tr class="odd">
+<td>它改变了原始数据或方法</td>
+<td>停止修改，请列出改动过的文件和分析决定，等待我确认。</td>
+</tr>
+<tr class="even">
+<td>生成的结果看不懂</td>
+<td>请用科研初学者能理解的方式说明每一步，尤其是结果代表什么、不代表什么。</td>
+</tr>
+</tbody>
+</table>
+<p>改颜色、改坐标标题、换文件格式——直接说就行。</p>
+<p>但<strong>排除样本、改分组、调阈值、换统计方法</strong>不一样，这些会影响科学结论。先说清理由，确认了再动。</p>
+<p>一次会话越改越乱，就停。留好原文件和修改记录，另开一个会话，用一句清楚的话重来。</p>
+<p><strong>别为省几分钟，沿着一份已经说不清怎么来的结果继续改。</strong></p>
+<hr />
+<h2 id="07怎样判断-agent-做出来的结果是否正确">07｜怎样判断 Agent 做出来的结果是否正确？</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/zh/08.webp" alt="两个 Agent，独立复核" /></p>
+<p>整个入门篇，最要紧的就是这一课。</p>
+<p><strong>快，不等于对。</strong> 它再自信地说「任务顺利完成」，也不代表用对了数据、选对了方法。</p>
+<p>入门阶段做两层检查：自己核关键结果，再找一个独立的 Agent 挑错。</p>
+<h3 id="让两个-agent-分工">让两个 Agent 分工</h3>
+<pre><code>                     你
+              定义任务，确认结果
+                /          \
+      Agent 1：执行分析     Agent 2：独立检查
+                \          /
+                核对真实证据</code></pre>
+<p>不用另买软件。同一个工具里开两个独立会话，就能练这种分工；手头有别的工具，分开用也行。</p>
+<p>但要记住：<strong>不同会话、不同模型可能犯同一个错</strong>，第二次复核不等于正确性保证。</p>
+<h3 id="现在尝试检查刚才的分析结果">现在，尝试检查刚才的分析结果</h3>
+<p>留着第一次分析的输出，另开一个独立会话，只把原始文件和输出结果交给检查者。<strong>别把第一个 Agent 的解释、判断或预期答案一起复制过去。</strong></p>
+<p>要严格独立，可以另建一个目录，只放原始数据和待审核文件的副本，免得它读到执行者留下的额外记录。</p>
+<p>发送：</p>
+<blockquote>
+<p>请独立检查这份模拟细胞实验分析结果。</p>
+<p>读取原始 Excel 和待审查的结果表、图或分析代码，重新计算各组的样本数和平均值，检查这些结果是否相互一致。</p>
+<p>如果有差异，请写明对应文件、发现的问题和重新计算的实际数值。检查代码或实际计算步骤，不要只根据原先报告的描述判断。不要修改任何原始文件和结果。</p>
+</blockquote>
+<p>做完后，把三样东西摆在一起：它重算的、原来那份、你自己手算的。</p>
+<p>有问题，回执行者会话让它改，改完再查一遍；拿不准就用 Excel 直接算。</p>
+<p>三方一致，只能说明<strong>这次练习里那几个数字</strong>对上了，不能推出一个更复杂的科研项目已经全部正确。</p>
+<h3 id="真正开展科研时还要检查什么">真正开展科研时，还要检查什么？</h3>
+<table>
+<thead>
+<tr class="header">
+<th>使用场景</th>
+<th>最基本的核对内容</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>文献调研</td>
+<td>打开 PMID 或 DOI 对应的真实文献；引用的原文是否支持说法，未取得全文的内容有没有被当成全文结论</td>
+</tr>
+<tr class="even">
+<td>实验数据处理</td>
+<td>样本和分组是否正确、是否重复、单位是否一致、缺失数据是否被擅自替换</td>
+</tr>
+<tr class="odd">
+<td>公共组学数据检索</td>
+<td>GEO 等数据库编号是否正确、样本信息与表达数据是否对应</td>
+</tr>
+<tr class="even">
+<td>药物信息整理</td>
+<td>是否混淆体外活性、动物研究、临床证据与监管审批</td>
+</tr>
+<tr class="odd">
+<td>临床研究信息整理</td>
+<td>注册试验不等于已经取得结果，研究结果也不等于个体诊疗建议</td>
+</tr>
+</tbody>
+</table>
+<p>新手不必一上来就掌握全部统计方法和工程技术，但<strong>得知道哪些问题自己还判断不了</strong>。</p>
+<p>如果某个结论会影响科研计划或下一步实验，回到可靠的原始证据，再请具备相应专业知识的人复核一遍。</p>
+<hr />
+<h2 id="写在入门篇的最后">写在入门篇的最后</h2>
+<p>学 AI Agent，不是为了让所有人一夜变成程序员。</p>
+<p>做生物医学、药学或计算研究，我们有自己的专业、自己的判断、自己真正想解决的问题。Agent 只是把那些耗时的操作变轻一点，<strong>把精力还给科研判断</strong>。</p>
+<p>七篇跟下来，哪怕只做成了一件小事，你也已经会了：</p>
+<ul>
+<li>怎么挑、怎么用一个 Agent；</li>
+<li>怎么让它读指定文件、交出能打开的结果；</li>
+<li>怎么把需求说清楚，必要时让 AI 帮你写指令；</li>
+<li>怎么一步步改结果、查证据，再让独立会话复核一遍。</li>
+</ul>
+<p>接下来，把单个任务放进一个真实的科研项目：数据、代码、文献、研究决策怎么组织，又怎么持续验证。</p>
+<p><strong>进阶篇见。</strong></p>
+<hr />
+<h3 id="资料与操作入口">资料与操作入口</h3>
+<p>文中主要操作和产品信息的原始来源。价格、界面、功能都会随版本变；正式用于教学时，以实际账号和客户端显示的版本为准。</p>
+<ul>
+<li><a href="https://chat.deepseek.com/">DeepSeek 网页版</a>；<a href="https://www.deepseek.com/zh/download/">官方下载与免费对话说明</a></li>
+<li><a href="https://www.kimi.com/help/agent/agent-overview">Kimi Agent 功能与产品入口</a>；<a href="https://www.kimi.com/help/agent/agent-quota-and-billing">Kimi Agent 额度与计费</a></li>
+<li><a href="https://www.kimi.com/help/kimi-work/overview">Kimi Work 产品介绍</a>；<a href="https://www.kimi.com/academy/kimi-work-getting-started">Kimi Work 入门指南</a>；<a href="https://www.kimi.com/help/membership/membership-overview">Kimi 会员权益</a></li>
+<li><a href="https://www.workbuddy.cn/docs/workbuddy/FirstTask">WorkBuddy 首次任务</a>；<a href="https://www.workbuddy.cn/docs/workbuddy/Task-Management">任务管理</a>；<a href="https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Permission-Modes">权限说明</a>；<a href="https://www.workbuddy.cn/docs/workbuddy/Pricing">定价详情</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/">PubMed</a>；<a href="https://www.ncbi.nlm.nih.gov/geo/">GEO</a>；<a href="https://clinicaltrials.gov/">ClinicalTrials.gov</a>；<a href="https://www.ebi.ac.uk/chembl/">ChEMBL</a>；<a href="https://pubchem.ncbi.nlm.nih.gov/">PubChem</a></li>
+<li><a href="https://chatgpt.com/features/codex-get-started/">OpenAI Codex 入门教程</a>；<a href="https://support.claude.com/en/articles/14552382-your-first-day-in-claude-code">Claude Code 首日操作指南</a></li>
+</ul>
+</article>

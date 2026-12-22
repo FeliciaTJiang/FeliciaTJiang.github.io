@@ -1,0 +1,447 @@
+---
+layout: single
+title: "AI Agent 101: From Zero to Your First Research Task"
+date: 2026-12-22 12:00:00 +0800
+insight_language: en
+permalink: /insights/ai-agent-101/
+author_profile: true
+share: true
+excerpt: "A practical beginner guide to using AI agents in biomedical research."
+lang: en
+social_image: /images/ai-agent-101/en/00_cover.webp
+---
+<link rel="stylesheet" href="/assets/css/ai-agent-101.css">
+<article class="agent-101" lang="en"><div class="article-links"><a href="/insights/">← All insights</a> · <a href="/insights/ai-agent-101-zh/">中文版</a></div><nav class="article-toc" aria-label="On this page"><strong>On this page</strong><ol><li><a href="#01--which-ai-agent-should-you-choose-as-a-beginner">01 | Which AI agent should you choose as a beginner?</a></li><li><a href="#02--how-do-you-install-and-use-your-first-ai-agent">02 | How do you install and use your first AI agent?</a></li><li><a href="#03--how-can-an-agent-access-research-files-on-your-computer">03 | How can an agent access research files on your computer?</a></li><li><a href="#04--complete-your-first-experimental-data-analysis">04 | Complete your first experimental data analysis</a></li><li><a href="#05--how-can-you-use-an-agent-if-you-do-not-know-how-to-write-prompts">05 | How can you use an agent if you do not know how to write prompts?</a></li><li><a href="#06--what-should-you-do-when-the-results-are-not-what-you-wanted">06 | What should you do when the results are not what you wanted?</a></li><li><a href="#07--how-can-you-tell-whether-an-agents-results-are-correct">07 | How can you tell whether an agent's results are correct?</a></li><li><a href="#a-final-note">A final note</a></li></ol></nav>
+<p><img fetchpriority="high" src="/images/ai-agent-101/en/00_cover.webp" alt="AI Agent 101: From zero to your first research task" /></p>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/en/01_contents.webp" alt="Learn AI agents in seven steps" /></p>
+<p>You download dozens of papers and need to read and organize them one by one.</p>
+<p>You finish a round of experiments and have several Excel spreadsheets waiting to be analyzed and visualized.</p>
+<p>You want to explore a public dataset, but when you open the folder, you do not know where to begin.</p>
+<p>In biomedical research, what we often lack is not ideas, but time and a helping hand to turn those ideas into results.</p>
+<p>Previously, you might ask AI, "How do I write this code?" It would give you an answer, but you still had to open the software, copy the code, run it, and fix the errors.</p>
+<p>Now you can say, "Read my data, calculate the results, make a figure, and give me the outputs to check."</p>
+<p>That is the shift brought about by AI agents: <strong>from giving you answers to helping you complete the work.</strong></p>
+<p>This series starts from the very beginning. No programming experience is required. If you can use a web browser and Excel, you are ready. Rather than introducing complicated technical concepts, we will focus on one thing: getting AI to help you complete a real, small research task.</p>
+<hr />
+<h2 id="01--which-ai-agent-should-you-choose-as-a-beginner">01 | Which AI agent should you choose as a beginner?</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/en/02_advisor_vs_agent.webp" alt="An AI assistant helps you think; an AI agent helps you execute" /></p>
+<h3 id="first-decide-what-you-need-an-advisor-or-an-execution-assistant">First, decide what you need: an advisor or an execution assistant?</h3>
+<p>Imagine that you have finished a cell experiment. You have a spreadsheet and want to calculate the mean for two groups and make a figure.</p>
+<p>If you ask AI how to analyze the data, it may explain the method or even provide code. But you still have to open the software, paste the code, run it, and deal with any errors.</p>
+<p>With an agent that can execute tasks, you can instead ask it to read the file, perform the calculations, generate a figure, save the results, and report what it actually did.</p>
+<p><strong>One helps you think things through; the other helps you put them into practice.</strong></p>
+<p>For simplicity, let us call them an advisor and an execution assistant. This is a functional distinction, not a rigid classification of products. A single product may offer both capabilities. What matters is which feature you are using and whether it has the tools and permissions needed to complete your task.</p>
+<h3 id="what-tools-are-available-in-china-and-internationally">What tools are available in China and internationally?</h3>
+<p>Start with three types of tasks. There is no need to install a dozen different tools.</p>
+<table>
+<thead>
+<tr class="header">
+<th>What you want to do</th>
+<th>Tools available in China</th>
+<th>Tools in supported international regions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Discuss research questions, organize ideas, and prepare instructions</td>
+<td>DeepSeek, Kimi chat</td>
+<td>ChatGPT, Claude</td>
+</tr>
+<tr class="even">
+<td>Organize documents and analyze spreadsheets in a browser</td>
+<td>Kimi Agent</td>
+<td>ChatGPT features with execution capabilities, relevant Claude work features</td>
+</tr>
+<tr class="odd">
+<td>Work directly with research files and data on your computer</td>
+<td>Tencent WorkBuddy, Kimi Work desktop app</td>
+<td>ChatGPT desktop app, Claude Cowork; Codex or Claude Code for programming and computation</td>
+</tr>
+</tbody>
+</table>
+<p><strong>This is not a model ranking.</strong> These are alternatives with broadly similar purposes. Features, permissions, and availability may change, so consult the current product documentation.</p>
+<h3 id="should-you-use-a-web-version-or-a-desktop-app">Should you use a web version or a desktop app?</h3>
+<p>A web version is often enough for brainstorming, searching for information, or processing a small number of files that you can upload.</p>
+<p>Research projects, however, rarely consist of just one file. A project folder may contain raw data, papers, scripts, spreadsheets, and figures. If you want an agent to read, analyze, revise, and save files continuously within a project folder, a desktop app can be more convenient. You do not have to upload each file repeatedly or download every result manually.</p>
+<p>One important reminder: <strong>a desktop app is not necessarily offline, and installing one does not guarantee that files will never be sent to the cloud.</strong> Follow your institution's data governance requirements and the product's privacy policies before using patient information, restricted datasets, or unpublished materials. For introductory exercises, use public or fictional data only.</p>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-01.webp" alt="Kimi Agent web interface (official help center screenshot)" /></p>
+<p><em>Figure: Kimi Agent web interface, from the <a href="https://www.kimi.com/help/agent/agent-overview">Kimi Help Center</a>. Model names in the screenshot may change with product updates.</em></p>
+<h3 id="recommended-combinations-for-beginners">Recommended combinations for beginners</h3>
+<p>In China, you can start with <a href="https://chat.deepseek.com/">DeepSeek</a> as your advisor and then choose one of the following:</p>
+<ul>
+<li><strong>If you do not want to install software:</strong> Try <a href="https://www.kimi.com/?agent=1">Kimi Agent</a> in your browser. Practice uploading spreadsheets, organizing papers, or generating files.</li>
+<li><strong>If you want to work directly with files on your computer:</strong> Choose either <a href="https://www.workbuddy.cn/">WorkBuddy</a> or <a href="https://www.kimi.com/products/kimi-work">Kimi Work</a>.</li>
+</ul>
+<p>I use WorkBuddy for the demonstrations below because I have personally used it, not because it is necessarily better. Kimi Work can also handle local files, manage projects, and analyze data. I have not tested both tools head-to-head using the same tasks, so <strong>it is too early to conclude which is more suitable</strong>.</p>
+<p>In officially supported international regions, use <a href="https://chatgpt.com/">ChatGPT</a> or <a href="https://claude.ai/">Claude</a> for everyday discussions, then switch to an execution feature or desktop tool that has the permissions needed for the actual task.</p>
+<h3 id="how-much-does-it-cost">How much does it cost?</h3>
+<p>Start with free access or trial allowances. Complete a few practice tasks before paying.</p>
+<p>Public subscription information for China, as checked on December 21, 2026 in the original article:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Product</th>
+<th>Access or pricing</th>
+<th>Important considerations</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DeepSeek</td>
+<td>Official free chat access</td>
+<td>Free chat does not mean unlimited access to every execution feature</td>
+</tr>
+<tr class="even">
+<td>WorkBuddy</td>
+<td>Free trial tier with 500 basic credits per month; standard tier RMB 99 for an individual month or RMB 70 with recurring monthly billing</td>
+<td>Credit consumption depends on the task and model</td>
+</tr>
+<tr class="odd">
+<td>Kimi</td>
+<td>Domestic recurring monthly plans: Go RMB 49, Plus RMB 99, Pro RMB 199</td>
+<td>Agent shares usage allowances with other membership features. Go does not include Kimi Code or Agent clusters. Kimi Work access and remaining usage are subject to the actual account interface.</td>
+</tr>
+</tbody>
+</table>
+<p>Sources: <a href="https://www.deepseek.com/zh/download/">DeepSeek official download page</a>, <a href="https://www.workbuddy.cn/docs/workbuddy/Pricing">WorkBuddy pricing</a>, <a href="https://www.kimi.com/help/membership/membership-overview">Kimi membership benefits and pricing</a>.</p>
+<p>Kimi's lowest advertised price is lower, but credits and shared usage allowances are not equivalent. We cannot directly compare how much work each subscription will support.</p>
+<p>For beginners, rankings are not the most important thing. Find a tool that can complete your task, lets you locate its outputs, and allows you to understand its process.</p>
+<p>Next, we will go from downloading an app to sending our first instruction.</p>
+<hr />
+<h2 id="02--how-do-you-install-and-use-your-first-ai-agent">02 | How do you install and use your first AI agent?</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/en/03_first_task.webp" alt="Start your first task: open or install, describe the task, review the output" /></p>
+<h3 id="try-an-agent-before-installing-any-software">Try an agent before installing any software</h3>
+<p>Still deciding which tool to use? Start with <a href="https://www.kimi.com/?agent=1">Kimi Agent</a>. Sign in as instructed and enter a small task. For example:</p>
+<blockquote>
+<p>Use PubMed as your primary source to identify five research articles on alternative splicing and protein function. Provide the title, year, journal, PMID, and original link for each article. If you cannot verify an article, tell me explicitly rather than inventing information.</p>
+</blockquote>
+<p>Check three things: Did it actually search? Did it show an execution process? Did it provide verifiable links or downloadable results? Open one or two original articles and compare.</p>
+<p><strong>You have just given your first research task to an AI agent.</strong></p>
+<p>If you want to go further and let it work with files on your computer, install a desktop version.</p>
+<h3 id="install-workbuddy">Install WorkBuddy</h3>
+<ol type="1">
+<li>Open the <a href="https://www.workbuddy.cn/">WorkBuddy website</a> and find its download page.</li>
+<li>Choose the Windows or macOS version for your computer. For other operating systems, consult the official installation guide.</li>
+<li>Find the downloaded installer in your Downloads folder and double-click it.</li>
+<li>Follow the setup instructions. On Windows, the default options are generally sufficient; on Mac, follow the installation prompts.</li>
+<li>Open the software and sign in. If you are redirected to a browser, complete the sign-in there and return to the app.</li>
+</ol>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-02.webp" alt="WorkBuddy official download interface" /></p>
+<p><em>Figure: Download and installation entry point. Source: <a href="https://www.workbuddy.cn/docs/workbuddy/FirstTask">WorkBuddy first-task tutorial</a>.</em></p>
+<p>Open the software, select "New Task," and send your first message:</p>
+<blockquote>
+<p>I am a biomedical researcher who is just starting to use AI agents. In simple English, explain how you can help me organize the literature, process experimental data, and perform basic analyses.</p>
+</blockquote>
+<p>The goal is not to get an impressive answer. It is simply to locate the new-task button, input box, send button, and output area.</p>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-03.webp" alt="WorkBuddy new task interface, official screenshot" /></p>
+<p><em>Figure: New task entry point. Source: <a href="https://www.workbuddy.cn/docs/workbuddy/FirstTask">WorkBuddy first-task tutorial</a>.</em></p>
+<p>The output area on the right is where you can review the results. When files are generated, open the "View all artifacts" option to locate them. It is perfectly normal for the first message to produce only text, without creating a file.</p>
+<h3 id="if-you-choose-kimi-work">If you choose Kimi Work</h3>
+<ol type="1">
+<li>Visit the <a href="https://www.kimi.com/products/kimi-work">Kimi Work download page</a> and select the version for your operating system.</li>
+<li>Install it and sign in with your Kimi account.</li>
+<li>Open the Work feature in the desktop app and send the same introductory message.</li>
+<li>The next chapter explains how to select a working folder. Keep permissions at their default settings or use manual approval. <strong>Do not enable fully automatic access.</strong></li>
+</ol>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-04.webp" alt="Kimi Work desktop interface, official getting-started screenshot" /></p>
+<p><em>Figure: Kimi Work's interface and settings entry point. Source: <a href="https://www.kimi.com/academy/kimi-work-getting-started">Kimi Work getting-started guide</a>. Use the screenshot to identify the interface only; do not enable unrestricted or fully automatic access.</em></p>
+<p>At this stage, you do not need to configure API keys, learn the command line, or install a programming environment. <strong>Open the software and send a message. That is enough to get started.</strong></p>
+<p>If you get stuck, check that you downloaded the correct version for your operating system. If your system displays a security warning, verify that the installer came from the official website and follow the legitimate instructions. Do not simply disable your security settings.</p>
+<hr />
+<h2 id="03--how-can-an-agent-access-research-files-on-your-computer">03 | How can an agent access research files on your computer?</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/en/04_workspace.webp" alt="Give your agent a workspace: input files, output files, and raw data protection" /></p>
+<p>Putting a spreadsheet on your desktop does not mean your agent automatically knows what the file is called or where it is located. Installing an agent on your computer does not mean it has permission to search all your files, either.</p>
+<p><strong>Start by giving it a small, well-defined workspace.</strong></p>
+<h3 id="step-1-create-a-small-research-project-folder">Step 1: Create a small research project folder</h3>
+<p>Right-click an empty area on your desktop and create a folder named "AI Agent Practice" (on macOS or Linux, use the appropriate file manager). Open it and create two subfolders:</p>
+<pre><code>AI Agent Practice/
+├── Input files/     Copies of original materials to be processed
+└── Output files/    Newly generated spreadsheets, figures, and scripts</code></pre>
+<p>Use the same structure for future tasks. Create separate project folders for literature, experimental data, or public omics datasets rather than mixing them together.</p>
+<h3 id="step-2-tell-your-desktop-agent-where-the-folder-is">Step 2: Tell your desktop agent where the folder is</h3>
+<p><strong>WorkBuddy:</strong></p>
+<p>When creating a task, use the group selector to create a new group, such as "Beginner Practice." Open the group settings, look for the option to associate a local folder, select "AI Agent Practice," and save. The first associated folder is generally the primary folder.</p>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-05.webp" alt="WorkBuddy interface for associating a local folder, official screenshot" /></p>
+<p><em>Figure: Associating a local folder with a task group. Source: <a href="https://www.workbuddy.cn/docs/workbuddy/Task-Management">WorkBuddy task management</a>.</em></p>
+<p><strong>Kimi Work:</strong></p>
+<p>Create a project in the desktop app, associate it with the existing "AI Agent Practice" folder, and send tasks within that project. Continue using it as your workspace. See the <a href="https://www.kimi.com/academy/kimi-work-getting-started">Kimi Work getting-started guide</a>.</p>
+<p><strong>Kimi Agent web version:</strong></p>
+<p>There is no need to associate a local folder. Upload a file in the browser, download the result when the task is complete, and save it manually in "Output files." For instructions that refer to local paths in later chapters, use "Read the file I uploaded and provide downloadable results" instead.</p>
+<h3 id="step-3-confirm-that-the-agent-can-access-your-practice-folder">Step 3: Confirm that the agent can access your practice folder</h3>
+<p>In the desktop app, send the following instruction:</p>
+<blockquote>
+<p>Create a text file in the "Output files" subfolder of the current workspace. Its contents should be "Workspace test successful." Do not modify any other files. When finished, tell me the complete path to the file.</p>
+</blockquote>
+<p>Then open "AI Agent Practice/Output files" on your desktop and look for yourself. Does the file exist? Are its contents correct?</p>
+<p>If it is missing, do not rush into data analysis. Check that the correct folder has been selected.</p>
+<p>In a web version, ask for a downloadable text file and save it yourself in "Output files."</p>
+<h3 id="three-habits-to-develop-around-file-permissions">Three habits to develop around file permissions</h3>
+<p><strong>First, do not grant access to your entire drive.</strong> Give the agent access only to the folder it needs for the current task.</p>
+<p><strong>Second, do not enable full access or fully automatic execution.</strong> Keep WorkBuddy in its default permission mode, and use default permissions or manual approval with Kimi Work. When a confirmation appears, read what the agent wants to do and which files it wants to access. If you do not understand, pause and ask.</p>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-06.webp" alt="WorkBuddy permissions menu, official screenshot" /></p>
+<p><em>Figure: WorkBuddy permission settings. Source: <a href="https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Permission-Modes">Default permissions and security sandbox</a>. Default permissions are not an absolute isolation guarantee.</em></p>
+<p><strong>Third, store your raw data separately.</strong> Make copies of important materials before processing them. Do not upload patient data, sensitive unpublished data, or confidential laboratory materials without confirming compliance.</p>
+<p>You now have a small, independent research workspace in which to practice.</p>
+<hr />
+<h2 id="04--complete-your-first-experimental-data-analysis">04 | Complete your first experimental data analysis</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/en/05_first_analysis.webp" alt="First data analysis: read data, calculate means, verify results" /></p>
+<p>Let us complete a very simple biomedical data analysis.</p>
+<p>We will not use real research data yet. The numbers below are entirely fictional, which has one major advantage: <strong>you already know the correct answer</strong>. If the agent makes a mistake, you can spot it immediately.</p>
+<h3 id="prepare-a-spreadsheet">Prepare a spreadsheet</h3>
+<p>Open Excel or WPS and enter this simulated cell experiment:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Sample ID</th>
+<th>Experimental group</th>
+<th style="text-align: right;">Measurement (arbitrary units)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>S1</td>
+<td>Control</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td>S2</td>
+<td>Control</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr class="odd">
+<td>S3</td>
+<td>Control</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="even">
+<td>S4</td>
+<td>Treatment</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="odd">
+<td>S5</td>
+<td>Treatment</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="even">
+<td>S6</td>
+<td>Treatment</td>
+<td style="text-align: right;">6</td>
+</tr>
+</tbody>
+</table>
+<p>Save it as <code>simulated_cell_experiment.xlsx</code> in "Input files."</p>
+<p>There are two groups, with three records per group. We will calculate only the number of samples and the mean, then make a simple figure. <strong>Do not perform significance testing or infer any biological effect.</strong></p>
+<h3 id="give-the-task-to-your-agent">Give the task to your agent</h3>
+<p>Create a new task in your WorkBuddy or Kimi Work practice project and copy this instruction:</p>
+<blockquote>
+<p>Read simulated_cell_experiment.xlsx from the Input files folder. Calculate the sample count and mean measurement for each experimental group, and create a bar chart showing the group means.</p>
+<p>Save the results table, figure, and the actual analysis code (or verifiable calculation steps) in the Output files folder. Do not modify the original spreadsheet. Do not perform statistical significance testing or draw any biological conclusions.</p>
+<p>When finished, explain the steps you actually performed and tell me where each output file is saved.</p>
+</blockquote>
+<p>If you are using a web version, upload the spreadsheet first, and replace "Save in the Output files folder" with "Provide downloadable output files." If your tool can return only one file at a time, generate the results table first, then the figure and analysis explanation separately. <strong>Make sure both use the same data.</strong></p>
+<p>After sending the instruction, take a look. Did the agent actually read the file, perform the calculation, and deliver a table and figure, or did it simply give you a written explanation?</p>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/official/official-07.webp" alt="WorkBuddy task results interface, official screenshot" /></p>
+<p><em>Figure: How to locate task outputs. Source: <a href="https://www.workbuddy.cn/docs/workbuddy/FirstTask">WorkBuddy first-task tutorial</a>. This is an official product example, not a screenshot of this particular exercise.</em></p>
+<h3 id="check-the-results-yourself">Check the results yourself</h3>
+<p>The expected results are:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Group</th>
+<th style="text-align: right;">Sample count</th>
+<th style="text-align: right;">Mean measurement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Control</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr class="even">
+<td>Treatment</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">5</td>
+</tr>
+</tbody>
+</table>
+<p>Why 20 and 5? Calculate (10 + 20 + 30) / 3 and (4 + 5 + 6) / 3 by hand.</p>
+<p>Open the saved table and verify three things:</p>
+<ul>
+<li>Are there three samples in each group?</li>
+<li>Are the means 20 and 5? Does the chart agree with the table?</li>
+<li>Open the original Excel file again. Are all six records unchanged?</li>
+</ul>
+<p>If something does not add up, do not move on just because the agent appears to have finished. Return to the same conversation and say, "Your mean values do not agree with my manual calculations. Please recalculate from the original data and tell me where the discrepancy occurred."</p>
+<p><strong>A task is not complete simply because the agent says it is. It is complete when you can verify what it actually calculated.</strong></p>
+<p>In real research, group means alone are far from sufficient. Biological and technical replicates, the presentation of variability, the statistical methods, and the experimental design all matter. This lesson is about executing and checking a task. <strong>Do not mistake the teaching example for a scientific finding.</strong></p>
+<p>If you work in pharmacy or clinical research, you can replace the spreadsheet with fictional compound properties, public trial information, or non-sensitive example data. <strong>First master the four steps of reading, calculating, delivering outputs, and checking them. Then gradually increase the difficulty.</strong></p>
+<hr />
+<h2 id="05--how-can-you-use-an-agent-if-you-do-not-know-how-to-write-prompts">05 | How can you use an agent if you do not know how to write prompts?</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/en/06_prompt.webp" alt="Not sure how to prompt? Ask AI to turn your idea into an instruction" /></p>
+<p>"Do I need to know how to write sophisticated prompts to use AI effectively?"</p>
+<p>No. A prompt is simply the message you send to AI. It is fine if your first attempt is not perfectly clear. <strong>You do not need to memorize prompt templates.</strong></p>
+<p>My own approach is straightforward: use one AI tool to clarify what I want, then ask an agent to do the work.</p>
+<h3 id="describe-what-you-want-in-plain-language">Describe what you want in plain language</h3>
+<p>Open DeepSeek, or the ordinary chat interface in Kimi, ChatGPT, or Claude, and send this message:</p>
+<blockquote>
+<p>I am learning to use AI agents. The research task I want to complete is: [Describe the task in your own words.]</p>
+<p>Please turn my description into a clear instruction that I can send directly to an AI agent. First confirm what data I have, what I want to obtain, what must not be changed without permission, and how I can verify whether the output is correct.</p>
+<p>If important parts of my request are unclear, ask me questions first rather than making consequential research decisions on my behalf.</p>
+</blockquote>
+<p>For example, if all you have in mind is "I want to compare two groups of cell experiment data and make a figure," enter that exact idea.</p>
+<p>The AI will probably ask you questions: What format are the files in? How many records are in each group? What is the experimental design? Do you need a table or a figure? Is significance testing required?</p>
+<p>Answer the questions you can. If you do not know, say, "I am not sure. Please explain." <strong>When it comes to group definitions, excluding samples, or choosing statistical methods, do not simply tell the AI to decide for you.</strong></p>
+<p>If your tool supports voice input, you can describe your ideas aloud. This is especially helpful when you are still organizing your thoughts. <strong>No one expects a perfectly written instruction on the first attempt.</strong></p>
+<h3 id="give-the-refined-instruction-to-your-execution-assistant">Give the refined instruction to your execution assistant</h3>
+<p>Read the instruction the AI prepared, confirm that it matches your intention, and then copy it into WorkBuddy, Kimi Work, or another suitable task-execution tool.</p>
+<p>Start with small tasks before moving on to larger ones.</p>
+<p>Sometimes, when an agent seems incapable of completing a task, <strong>the real problem is that you and the agent have different understandings of the same objective.</strong></p>
+<p>Here is a useful instruction to remember:</p>
+<blockquote>
+<p>Before starting, restate the task in your own words and explain how you intend to complete it. If important issues have not been resolved, ask me for clarification. Wait for my confirmation before executing the task.</p>
+</blockquote>
+<p><strong>In short: ask it to restate the task before asking it to act.</strong> This is intent alignment. You do not need to learn the engineering terminology first. An additional round of discussion can prevent the task from drifting in the wrong direction.</p>
+<hr />
+<h2 id="06--what-should-you-do-when-the-results-are-not-what-you-wanted">06 | What should you do when the results are not what you wanted?</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/en/07_revision.webp" alt="Refine the results: identify the issue, revise, check again" /></p>
+<p>It is completely normal for the first output to fall short of your expectations.</p>
+<p>As researchers, we repeatedly revise our analyses, check results, and adjust figures. Working with an agent is no different. <strong>Do not switch tools after a single failure, and do not feel that you need to explain the whole project from scratch every time.</strong></p>
+<p>Return to the simulated spreadsheet from the previous exercise and send this instruction in the same task:</p>
+<blockquote>
+<p>Add the sample count and standard deviation for each group to the existing results table, and regenerate the figure. Clearly specify how you calculated the standard deviation. Preserve the original data and previous versions of the results. Do not change any other analysis rules beyond these two requested modifications.</p>
+</blockquote>
+<p>You have introduced a new requirement without giving the agent permission to redefine groups or alter the raw data. When it finishes, check again: Do the table, sample counts, and figure agree? You can calculate the standard deviation manually or verify it in Excel.</p>
+<h3 id="what-can-you-say-when-you-encounter-a-problem">What can you say when you encounter a problem?</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Situation</th>
+<th>Instruction you can send directly</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>I am not sure whether it understands my request</td>
+<td>Please restate my requirements in your own words.</td>
+</tr>
+<tr class="even">
+<td>I do not know how it plans to analyze the data</td>
+<td>List your planned steps and wait for my confirmation before starting.</td>
+</tr>
+<tr class="odd">
+<td>It is going in the wrong direction</td>
+<td>Pause execution. I will explain the research question again.</td>
+</tr>
+<tr class="even">
+<td>I cannot find the output file</td>
+<td>Tell me the complete path to the generated file.</td>
+</tr>
+<tr class="odd">
+<td>Execution failed or produced an error</td>
+<td>Explain the cause of the error and the actual changes you make. Try to fix it and run the task again.</td>
+</tr>
+<tr class="even">
+<td>The result does not match my expected answer</td>
+<td>Recalculate from the original data and show the calculation steps and discrepancies.</td>
+</tr>
+<tr class="odd">
+<td>It changed the original data or analysis method</td>
+<td>Stop modifying files. List the files and analytical decisions that were changed, and wait for my confirmation.</td>
+</tr>
+<tr class="even">
+<td>I do not understand the output</td>
+<td>Explain each step in a way a beginner can understand, especially what the result does and does not mean.</td>
+</tr>
+</tbody>
+</table>
+<p>For cosmetic changes, such as colors, axis labels, and file formats, you can simply state what you want.</p>
+<p>However, <strong>excluding samples, changing group assignments, adjusting thresholds, and switching statistical methods are different.</strong> These decisions can alter the scientific conclusion. Discuss the rationale and confirm the decision before making the change.</p>
+<p>If a conversation becomes increasingly confusing after multiple revisions, stop. Preserve the original files and modification history, start a new conversation, and explain the task clearly.</p>
+<p><strong>Do not save a few minutes by continuing to modify results whose origins you can no longer explain.</strong></p>
+<hr />
+<h2 id="07--how-can-you-tell-whether-an-agents-results-are-correct">07 | How can you tell whether an agent's results are correct?</h2>
+<p><img loading="lazy" decoding="async" src="/images/ai-agent-101/en/08_validation.webp" alt="Two agents, independent review: run the analysis, review independently, verify the final results yourself" /></p>
+<p>This is the most important chapter in the entire beginner series.</p>
+<p><strong>Fast does not mean correct.</strong> Even when the agent confidently announces that a task was completed successfully, that does not mean it used the right data or selected the right methods.</p>
+<p>At this stage, use two levels of verification: check the key results yourself, then ask a separate agent to look for errors.</p>
+<h3 id="give-two-agents-different-responsibilities">Give two agents different responsibilities</h3>
+<pre><code>                         You
+             Define the task and confirm the results
+                    /                   \
+       Agent 1: Run the analysis     Agent 2: Review independently
+                    \                   /
+                   Check the actual evidence</code></pre>
+<p>You do not need to purchase another software product. Open two independent conversations within the same tool to practice this division of responsibilities. If you have access to other tools, you can also use different ones.</p>
+<p>Remember, however, that <strong>different conversations and different models can make the same mistake</strong>. A second review is not a guarantee of correctness.</p>
+<h3 id="now-try-reviewing-the-previous-analysis">Now, try reviewing the previous analysis</h3>
+<p>Keep the outputs from your first analysis. Start a separate conversation, and give the reviewer only the original spreadsheet and the outputs to check. <strong>Do not copy the first agent's explanation, interpretation, or expected answer into the new conversation.</strong></p>
+<p>For a stricter separation, create a separate folder containing only copies of the original data and the outputs to review, so the reviewing agent does not read additional notes generated by the first agent.</p>
+<p>Send this prompt:</p>
+<blockquote>
+<p>Independently review the analysis of this simulated cell experiment.</p>
+<p>Read the original Excel spreadsheet and the results table, figure, or analysis code being reviewed. Recalculate the sample count and mean for each group, and check whether the outputs are consistent with one another.</p>
+<p>If you find discrepancies, identify the corresponding file, explain the problem, and report the actual values you obtained from your independent calculation. Examine the code or actual calculation steps rather than relying on the original report's description. Do not modify the raw files or existing results.</p>
+</blockquote>
+<p>When it finishes, compare three things: the reviewer's recalculated results, the original analysis, and your manual calculation.</p>
+<p>If there is a problem, return to the execution agent and ask it to fix the issue, then check again. If you are still unsure, calculate the values directly in Excel.</p>
+<p>Agreement among all three sources only tells you that <strong>the specific numbers in this exercise</strong> match. It does not establish that a more complex research project is correct in every respect.</p>
+<h3 id="what-else-should-you-check-in-real-research">What else should you check in real research?</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Research scenario</th>
+<th>Essential checks</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Literature review</td>
+<td>Open the actual paper associated with the PMID or DOI. Confirm that the original evidence supports the claim and that content from an unavailable full text has not been presented as a verified conclusion.</td>
+</tr>
+<tr class="even">
+<td>Experimental data processing</td>
+<td>Check sample identities, group assignments, duplicates, consistent units, and whether missing values have been replaced without authorization.</td>
+</tr>
+<tr class="odd">
+<td>Public omics data retrieval</td>
+<td>Confirm database accession numbers, such as GEO identifiers, and verify that sample metadata correspond to the expression data.</td>
+</tr>
+<tr class="even">
+<td>Drug information review</td>
+<td>Check whether in vitro activity, animal studies, clinical evidence, and regulatory approval are being confused.</td>
+</tr>
+<tr class="odd">
+<td>Clinical research information</td>
+<td>A registered trial does not necessarily have results, and research findings are not the same as individualized clinical advice.</td>
+</tr>
+</tbody>
+</table>
+<p>Beginners do not need to master every statistical method or engineering technique at once. But <strong>you do need to recognize which questions you are not yet qualified to judge.</strong></p>
+<p>If a conclusion will influence a research plan or the next experiment, return to reliable primary evidence and have someone with the relevant expertise review it.</p>
+<hr />
+<h2 id="a-final-note">A final note</h2>
+<p>Learning how to use AI agents is not about turning every researcher into a programmer overnight.</p>
+<p>Whether we work in biomedical science, pharmacy, or computational research, we bring our own knowledge, judgment, and scientific questions. Agents help reduce the time spent on repetitive operations, allowing us to <strong>devote more attention to scientific judgment</strong>.</p>
+<p>After completing these seven chapters, even if you have only completed one small task, you now know:</p>
+<ul>
+<li>How to choose and use an AI agent.</li>
+<li>How to give it access to specified files and obtain outputs you can open.</li>
+<li>How to communicate your needs clearly and use AI to help prepare instructions when needed.</li>
+<li>How to refine the results, check the evidence, and request an independent review in a separate conversation.</li>
+</ul>
+<p>The next step is to apply these individual tasks within a real research project: how to organize data, code, literature, and research decisions, and how to validate them continuously.</p>
+<p><strong>See you in the advanced series.</strong></p>
+<hr />
+<h3 id="resources-and-official-guides">Resources and official guides</h3>
+<p>The following are the original sources of the main operating instructions and product information in this article. Prices, interfaces, and features may change over time. For formal teaching or implementation, consult the actual account and current app version.</p>
+<ul>
+<li><a href="https://chat.deepseek.com/">DeepSeek web version</a>; <a href="https://www.deepseek.com/zh/download/">Official download and free chat information</a></li>
+<li><a href="https://www.kimi.com/help/agent/agent-overview">Kimi Agent overview</a>; <a href="https://www.kimi.com/help/agent/agent-quota-and-billing">Kimi Agent usage and billing</a></li>
+<li><a href="https://www.kimi.com/help/kimi-work/overview">Kimi Work product overview</a>; <a href="https://www.kimi.com/academy/kimi-work-getting-started">Kimi Work getting-started guide</a>; <a href="https://www.kimi.com/help/membership/membership-overview">Kimi membership benefits</a></li>
+<li><a href="https://www.workbuddy.cn/docs/workbuddy/FirstTask">WorkBuddy first-task tutorial</a>; <a href="https://www.workbuddy.cn/docs/workbuddy/Task-Management">Task management</a>; <a href="https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Permission-Modes">Permission modes</a>; <a href="https://www.workbuddy.cn/docs/workbuddy/Pricing">Pricing</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/">PubMed</a>; <a href="https://www.ncbi.nlm.nih.gov/geo/">GEO</a>; <a href="https://clinicaltrials.gov/">ClinicalTrials.gov</a>; <a href="https://www.ebi.ac.uk/chembl/">ChEMBL</a>; <a href="https://pubchem.ncbi.nlm.nih.gov/">PubChem</a></li>
+<li><a href="https://chatgpt.com/features/codex-get-started/">OpenAI Codex getting-started guide</a>; <a href="https://support.claude.com/en/articles/14552382-your-first-day-in-claude-code">Your first day with Claude Code</a></li>
+</ul>
+</article>
