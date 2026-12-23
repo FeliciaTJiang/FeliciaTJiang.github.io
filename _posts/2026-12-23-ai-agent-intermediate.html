@@ -1,0 +1,182 @@
+---
+layout: single
+title: "AI Agents: Intermediate Guide | 6 Practical Tips from Four Years of Computational Research"
+date: 2026-12-23 00:00:00 +0800
+insight_language: en
+permalink: /insights/ai-agent-intermediate/
+author_profile: true
+share: true
+excerpt: "Six practical tips and a complete research workflow for using AI agents in biomedical research."
+lang: en
+social_image: /images/ai-agent-intermediate/en/00.webp
+---
+<link rel="stylesheet" href="/assets/css/ai-agent-intermediate.css">
+<div class="article-progress" aria-hidden="true"></div><div class="agent-intermediate" id="top" lang="en"><p class="site-links"><a href="/insights/">← All insights</a> · <a href="/insights/ai-agent-intermediate-zh/">中文版</a></p>
+<header>
+<p class="series">AI Agents for Biomedicine · Intermediate Guide</p>
+<h1 class="sr-only">AI Agents: Intermediate Guide | 6 Practical Tips from Four Years of Computational Research</h1>
+<p class="mobile-title" aria-hidden="true">AI Agents: Intermediate Guide</p>
+<figure class="cover"><img fetchpriority="high" src="/images/ai-agent-intermediate/en/00.webp" width="1983" height="793" alt="AI Agents: Level Up. Four years of computational research, six practical tips. A researcher with two AI assistants."></figure>
+<div class="reading-info">
+<div class="info"><b>Who is this for?</b><span>Students, faculty and researchers in medicine, pharmacy and life sciences. No programming experience required.</span></div>
+<div class="info"><b>Reading time</b><span>About 6–8 minutes. Short on time? Start with the six tips in Part 1.</span></div>
+</div>
+<div class="keyline">One rule to remember: use AI chat to think, and an agent to get things done.</div>
+<nav class="nav" aria-label="Contents">
+<h2>How to read this guide</h2>
+<div class="toc-grid">
+<div class="toc-row"><div class="toc-label">Part 1</div><div><div class="toc-links"><a href="#tips">01 | 6 Practical Tips</a></div><p class="toc-desc">Choose the right tools and avoid wasting time on unworkable research.</p></div></div>
+<div class="toc-row"><div class="toc-label">Part 2</div><div><div class="toc-links"><a href="#tools">02 | Python and the Coding Interface</a></div><p class="toc-desc">Organize research data on your own computer.</p></div></div>
+<div class="toc-row"><div class="toc-label">Part 3</div><div><div class="toc-links"><a href="#step03">03 | Literature Review</a><a href="#step04">04 | Research Question and Data Discovery</a><a href="#step05">05 | Let the Agent Work</a><a href="#step06">06 | Review the Results and Iterate</a></div><p class="toc-desc">Follow a single-cell project from start to finish and build your own AI research workflow.</p></div></div>
+</div></nav>
+</header>
+<div class="intro">
+<p>In the previous guide, we learned how to use AI to complete a single task. This time, we'll use AI to work through an entire research project.</p>
+<p>Here's a sobering comparison. Some researchers use AI to organize hundreds of files in an afternoon. Others spend three months only to discover that their data cannot answer their research question.</p>
+<p>After four years of computational research, I've become increasingly convinced of one thing:<strong> What really makes the difference isn't how many tools you install, but how you use them.</strong></p>
+<p>This guide doesn't require advanced programming or Linux. Here are six practical tips I use every day.</p>
+</div>
+<section id="tips" class="section">
+<p class="section-label">Part 1</p><h2>6 Practical Tips (Short on time? Read this first.)</h2>
+<article class="tip" id="tip1">
+<h3><span class="tipnum">TIP 1</span> The more ambitious an AI-generated research idea sounds, the more cautious you should be</h3>
+<figure class="illustration"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/en/01.webp" width="1448" height="1086" loading="lazy" alt="Check whether the project is feasible: a researcher breaks a big plan into manageable steps."></figure>
+<p>AI loves big ideas.<br>“Investigate the dynamic changes in immune cells during liver cancer metastasis.” It sounds impressive, especially if you're new to the lab.</p>
+<p>But anyone who has spent two or three years in research may recognize the problem: the science might make sense, but the data, experiments and funding may be beyond your reach.</p>
+<p><strong>Don't just ask, “Can this project be done?” Ask, “Can I do it?”</strong></p>
+<p>My approach is simple, but it works. Ask AI to break the entire plan down into steps, then ask yourself:</p>
+<ul><li>How exactly will I do this step?</li><li>What data, methods and experimental conditions will I need?</li><li>Can my current resources support it?</li><li>What question will this step actually answer?</li></ul>
+<p>Keep asking whenever you don't understand something. If AI still cannot explain it clearly, pause, consult the literature or ask someone with experience.</p>
+<p><strong> One of the biggest mistakes in research is failing to narrow the question at the beginning.</strong> If you blindly follow everything the agent suggests, you may spend months discovering that your data cannot answer your question.</p>
+<blockquote>Remember: start small, make it feasible, then gradually expand.</blockquote>
+</article>
+<article class="tip" id="tip2">
+<h3><span class="tipnum">TIP 2</span> Use two AIs and know which one to turn to</h3>
+<figure class="illustration"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/en/02.webp" width="1448" height="1086" loading="lazy" alt="Two AI assistants cross-check each other: one proposes a plan and the other reviews it independently."></figure>
+<p>Here's the combination I use:</p>
+<div class="table-wrap"><table><thead><tr><th>What I need to do</th><th>Tools I usually use</th><th>Alternatives available in mainland China</th></tr></thead><tbody><tr><td>Discuss ideas, review literature and plan research</td><td>ChatGPT chat</td><td>DeepSeek</td></tr><tr><td>Get a second perspective and an independent review</td><td>Claude chat</td><td>Kimi</td></tr><tr><td>Write code, run analyses and manage files</td><td>Codex</td><td>WorkBuddy or Kimi Work</td></tr></tbody></table></div>
+<p>One rule to remember: <strong>Use AI chat to think, and an agent to get things done.</strong></p>
+<p>Why two? For important research decisions, I ask a second AI to review the question <strong>independently</strong>. I don't show it the first AI's conclusion, so it is less likely to simply agree. Even when both AIs agree, that does not guarantee they are right.</p>
+<p class="note">Features and regional availability depend on each provider's official documentation. Use platforms you can access normally.</p>
+</article>
+<article class="tip" id="tip3">
+<h3><span class="tipnum">TIP 3</span> Type less, speak more</h3>
+<figure class="illustration"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/en/03.webp" width="1448" height="1086" loading="lazy" alt="Type less, speak more: voice input turns spoken ideas into clear research notes."></figure>
+<p>I use voice input all the time.</p>
+<p>First, it's fast. Second, when I type, I tend to leave out research context, doubts and details. Speaking helps me get all of that out.<strong> Talking through a problem also helps me organize my thoughts.</strong></p>
+<figure class="ui-shot voice"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/en/04.webp" loading="lazy" alt="The microphone button next to the ChatGPT message box"><figcaption>Figure: Click the microphone next to the message box to transcribe your speech. Source: <a href="https://help.openai.com/en/articles/12168547-voice-dictation-faq" target="_blank" rel="noopener">ChatGPT's official voice dictation guide</a>. You can also use voice input in other AI tools or your computer's built-in dictation.</figcaption></figure>
+<p>Of course, speaking can be repetitive or jump between ideas, and technical terms may be transcribed incorrectly. After checking the transcript, I usually add:</p>
+<blockquote class="prompt"><span class="label">Try asking AI:</span>My thoughts were a bit scattered. Please organize them first. Ask me questions if anything is unclear, and don't rush to give advice.</blockquote>
+<p>That one request can turn a messy voice transcript into a clear list.</p>
+</article>
+<article class="tip" id="tip4">
+<h3><span class="tipnum">TIP 4</span> One project, one main AI chat</h3>
+<figure class="illustration"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/en/05.webp" width="1448" height="1086" loading="lazy" alt="One project, one main chat: research discussions, data and figures stay together."></figure>
+<p>Don't start a new chat every time you have an idea. A new chat often lacks the full project context, so you'll need to explain the literature, plan and previous progress all over again.</p>
+<p>I try to keep the research background, papers, project plan and agent outputs in one main conversation. This helps AI follow what I'm doing and keeps my research reasoning consistent.</p>
+<p>If the conversation becomes too long, ask AI to summarize key decisions, existing results and next steps. Take that summary into a new chat.</p>
+<blockquote>Remember: one project, one main conversation.</blockquote>
+</article>
+<article class="tip" id="tip5">
+<h3><span class="tipnum">TIP 5</span> Don't rush to collect skills</h3>
+<figure class="illustration"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/en/06.webp" width="1448" height="1086" loading="lazy" alt="Don't rush to collect skills: develop consistent project habits first."></figure>
+<p>Think of a skill as a prepared instruction card that gives an agent a method for completing a task.</p>
+<p>Many newcomers start collecting skills immediately. Their bookmarks fill up, but their research hasn't moved forward. At the intermediate stage, I recommend the opposite:<strong> Don't worry about learning skills yet.</strong></p>
+<p>What truly improves efficiency is the habits you build into every detail of your work, not the belief that using somebody else's instructions once will make your project successful.</p>
+<p>Once you have developed a consistent research workflow, consider turning it into your own skill. We'll return to this in the expert guide.</p>
+</article>
+<article class="tip" id="tip6">
+<h3><span class="tipnum">TIP 6</span> Don't pay until usage limits really hold you back</h3>
+<figure class="illustration"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/en/07.webp" width="1448" height="1086" loading="lazy" alt="Upgrade only when you need to: make the most of your current tools and usage limits."></figure>
+<p>You don't need to subscribe to several platforms right away.</p>
+<p class="note">A token is a unit used to measure content processed by a model. A platform's usage allowance is more like an energy meter in a game. The two are not exactly the same.</p>
+<p>Many of my friends in computational research didn't spend much money initially. Using several good platforms together can save money and make cross-checking easier.</p>
+<p>When should you pay? The answer is simple:<strong> Consider upgrading when usage limits genuinely hold back your research productivity.</strong></p>
+</article>
+</section>
+<section id="tools" class="section">
+<p class="section-label">Part 2</p><h2>02 | You don't need Linux, but don't be afraid of the terminal</h2>
+<p>If you've never programmed before, start by getting to know Python.</p>
+<p>Imagine your computer is a new student in your lab. You want it to merge three spreadsheets, calculate averages and draw a chart.<strong> Python is a language for writing instructions that your computer can carry out.</strong> Today, you don't even have to write those instructions from scratch. Explain what you want in everyday language and let AI help write the code.</p>
+<p>First, download <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">Python</a>. Then choose just one of these tools:</p>
+<ul><li><strong><a href="https://code.visualstudio.com/download" target="_blank" rel="noopener">VS Code</a></strong>: View files, write code and run programs. You can install Microsoft's Python extension.</li><li><strong><a href="https://cursor.com/download" target="_blank" rel="noopener">Cursor</a></strong>: A similar coding workspace with a built-in AI assistant.</li></ul>
+<p>Choose either one. You don't need both. Your own Windows or Mac computer is enough to get started.</p>
+<figure class="ui-shot"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/en/08.png" loading="lazy" alt="Official VS Code interface: file explorer on the left, editor in the middle and terminal at the bottom."><figcaption>Figure: Official VS Code interface. Source: <a href="https://code.visualstudio.com/docs/editing/getting-started/userinterface" target="_blank" rel="noopener">Official user interface guide</a>.</figcaption></figure>
+<p>Recognize these three areas first:</p>
+<div class="table-wrap"><table><thead><tr><th style="width:25%">Location</th><th>How to use it</th></tr></thead><tbody><tr><td><strong>Left: File Explorer</strong></td><td>Open your research folder. Right-click to create files or folders.</td></tr><tr><td><strong>Middle: Editor</strong></td><td>Click a file on the left to view it here. Copy, paste, edit and save as you normally would.</td></tr><tr><td><strong>Bottom: Terminal</strong></td><td>Open the Terminal menu, type a command, press Enter and read the output.</td></tr></tbody></table></div>
+<p>Don't know what command to use? Ask AI directly: “I'm on a Mac. Give me a command to check whether Python is installed.”<strong> Understand what the command does before copying it in.</strong></p>
+<blockquote>Send written requests to the AI chat → save code in the editor → run commands in the terminal.</blockquote>
+<p>Cursor and VS Code configured with an AI service also have separate chat panels. Sometimes a single command can process hundreds of files, much faster than clicking each one.</p>
+</section>
+<section id="project" class="section">
+<p class="section-label">Part 3</p><h2>Hands-on: Work through a research project</h2>
+<p>Let's walk through an example. Suppose I want to study <strong>changes in immune cells during liver cancer metastasis</strong>.</p>
+<p class="note">Think of immune cells as the body's patrol team. Single-cell research examines data at the level of individual cells, rather than looking only at averages across a whole tissue.</p>
+<nav class="steps-overview" aria-label="Four stages of a single-cell project"><a href="#step03">03 Literature Review<span>See what others have done</span></a><a href="#step04">04 Question and Data<span>Check feasibility</span></a><a href="#step05">05 Agent Execution<span>Write code and generate results</span></a><a href="#step06">06 Review Results<span>Check and iterate</span></a></nav>
+<article class="step" id="step03">
+<h3><span class="stepnum">03 | </span> Step 1: Review the literature before running analyses</h3>
+<p>I start in a regular AI chat, without using an agent yet.</p>
+<blockquote class="prompt"><span class="label">Try asking AI:</span>Review single-cell research from the past five years on liver cancer metastasis and the immune microenvironment. What have researchers done? What data did they use? What did they find? Which questions remain unresolved? Put important papers in a table with links to the original articles. Flag any papers for which you can access only the abstract.</blockquote>
+<p>I like AI to organize papers in a table like this:</p>
+<div class="table-wrap"><table class="wide template"><thead><tr><th>Paper and link</th><th>Year</th><th>Samples and data</th><th>Key findings</th><th>Limitations</th><th>Relevance to my project</th></tr></thead><tbody><tr><td colspan="6">Organize each paper using these fields.</td></tr></tbody></table></div>
+<p>For important papers, ask a follow-up question:<strong> Which figure supports this conclusion? Is it a computational prediction or experimentally validated?</strong></p>
+<p>Then open <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed</a> or the original journal article yourself to verify it, and ask another AI to identify any missing papers.</p>
+<blockquote>Remember: find out what others have already done before deciding what you will do.</blockquote>
+</article>
+<article class="step" id="step04">
+<h3><span class="stepnum">04 | </span> Step 2: Define the research question, then investigate the data</h3>
+<p>After reviewing the literature, I might narrow the project down to one question:<br><strong> Does immune cell composition differ between primary and metastatic liver cancer lesions?</strong></p>
+<p class="note">A primary lesion is where the tumor originally developed; a metastatic lesion forms when the cancer spreads to another site.</p>
+<p>Following Tip 1, ask AI to break down the plan and assess for yourself whether you can complete each step.</p>
+<p>Next, ask AI to search <a href="https://www.ncbi.nlm.nih.gov/geo/" target="_blank" rel="noopener">NCBI GEO</a> and other databases for suitable datasets, and organize them in a table:</p>
+<div class="table-wrap"><table class="wide template"><thead><tr><th>Dataset and link</th><th>Disease and tissue</th><th>Number of patients</th><th>Groups</th><th>Downloadable?</th><th>Suitable?</th></tr></thead><tbody><tr><td colspan="6">Verify each dataset using these fields.</td></tr></tbody></table></div>
+<p><strong>Always open the actual dataset page yourself to check what AI has found.</strong></p>
+<p>Two particularly common pitfalls:</p>
+<ul><li>Thousands of cells from a single patient <strong>do not represent</strong> thousands of independent patients. More cells do not mean more people.</li><li>If primary and metastatic lesions come from entirely different studies, comparing them may be like comparing exam scores from different classes that took different exams at different times. This can lead to <strong>batch confounding</strong>.</li></ul>
+<p>If you cannot find suitable data, revise your research question rather than forcing the analysis. Once the data are confirmed, ask AI to save the research plan as a file.</p>
+</article>
+<article class="step" id="step05">
+<h3><span class="stepnum">05 | </span> Step 3: Let the agent get to work</h3>
+<p>Create a project folder to keep all your materials together.</p>
+<pre aria-label="Example project folder structure">Liver_Cancer_Single_Cell/
+├── Project_Plan.md
+├── Literature/
+├── Data/
+├── Code/
+├── Results/
+└── Progress_Notes.md</pre>
+<p>Next, return to the original AI chat and say:</p>
+<blockquote class="prompt"><span class="label">Send to the AI chat</span>Turn the plan we just agreed on into a task instruction that I can send directly to an agent. Start by organizing the data, then move on to the analysis.</blockquote>
+<p>Send those instructions to the agent. For example:</p>
+<blockquote class="prompt"><span class="label">Send to the agent</span>Read the project plan, verify samples and group assignments, write Python code to count cells per sample, and plot the results. Save the code, results and progress notes. Preserve the raw data and do not remove any samples without approval.</blockquote>
+<p>Beginners can practice with small, processed public datasets or sample metadata tables. There's no need to download an entire raw sequencing project.</p>
+<p><strong>Complete one small task at a time. Check the results before moving on.</strong></p>
+</article>
+<article class="step" id="step06">
+<h3><span class="stepnum">06 | </span> Step 4: Return to the AI chat after the agent finishes</h3>
+<p>I send the agent's figures, statistical results and main analysis steps back to the AI chat where I've been discussing the project.</p>
+<blockquote class="prompt"><span class="label">Send back to the original AI chat</span>Here are the agent's results. Given our original research question, check the data, group assignments and analysis methods. What can these results tell us? What can't they tell us? What should we do next?</blockquote>
+<p>Ask another AI to independently review important results. Personally spot-check raw data, sample counts, group assignments and code.</p>
+<p>The entire process looks like this:</p>
+<div class="flow" role="img" aria-label="Discuss with AI, generate instructions, let the agent execute, return to the original chat to review, discuss, refine and repeat."><div class="flow-track"><div class="flow-box">Discuss with AI</div><div class="flow-arrow">→</div><div class="flow-box">Generate instructions</div><div class="flow-arrow">→</div><div class="flow-box action">Agent execution</div></div><div class="flow-back">↶ Back to the original AI chat: review, discuss, refine and continue</div></div>
+<p>When an error occurs, send the <strong>full error message</strong> to AI and ask what caused it. Do not modify the raw data arbitrarily.</p>
+<p>Three things to remember:</p>
+<ul><li>Before sharing patient information or unpublished research materials, check which AI services your institution permits you to use.<strong> A desktop agent does not necessarily process everything locally on your computer.</strong></li><li>Finally, ask the agent to update the project progress notes. Even if you switch AI tools later, you can continue from your project folder.</li><li>Switching AI tools is not the problem. Failing to keep records is.</li></ul>
+</article>
+</section>
+<section class="closing" id="summary"><h2>To sum up, three rules</h2>
+<ol><li><strong>Use AI chat to think, an agent to execute, and return to chat to review.</strong></li><li><strong>Start with a small, feasible research question and inspect the data yourself.</strong></li><li><strong>Habits matter more than tools. Records matter more than memory.</strong></li></ol>
+<p>This is how I use AI in my daily research. At the intermediate level, you don't need to memorize lots of code or collect dozens of tools.</p>
+<p style="margin-bottom:0"><strong>What matters most is being able to think, execute, review and iterate throughout a research project.</strong></p></section>
+<footer class="references">
+<h2>References and Further Reading</h2>
+<ul>
+<li><a href="https://code.visualstudio.com/docs/editing/getting-started/userinterface" target="_blank" rel="noopener">VS Code official user interface guide</a>; <a href="https://code.visualstudio.com/docs/python/python-tutorial" target="_blank" rel="noopener">Python setup and execution guide</a>.</li>
+<li><a href="https://help.openai.com/en/articles/12168547-voice-dictation-faq" target="_blank" rel="noopener">ChatGPT official voice dictation guide</a>.</li>
+<li>Heumos et al., <a href="https://www.nature.com/articles/s41576-023-00586-w" target="_blank" rel="noopener">Best practices for single-cell analysis across modalities</a>, Nature Reviews Genetics (2023).</li>
+<li><a href="https://www.sc-best-practices.org/conditions/differential-gene-expression/" target="_blank" rel="noopener">Single-cell best practices: differential expression analysis</a>.</li>
+</ul>
+<p>The single-cell example is hypothetical and intended for teaching. It does not represent completed research. The seven cartoon illustrations were created for this series.</p>
+<p><a href="#top">Back to top</a></p>
+</footer>
+<a class="back-top" href="#top">↑ Back to top</a></div><script>(function(){const bar=document.querySelector('.article-progress'),article=document.querySelector('.agent-intermediate');if(!bar||!article)return;let scheduled=false;function update(){const r=article.getBoundingClientRect(),total=Math.max(1,article.offsetHeight-innerHeight),progress=Math.max(0,Math.min(1,-r.top/total));bar.style.transform='scaleX('+progress+')';scheduled=false}addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(update)}},{passive:true});addEventListener('resize',update);update();const links=[...document.querySelectorAll('.agent-intermediate .nav a[href^="#"]')];const sections=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);if('IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('is-active',a.getAttribute('href')==='#'+entry.target.id))}}},{rootMargin:'-15% 0px -70% 0px'});sections.forEach(s=>observer.observe(s))}})();</script>

@@ -1,0 +1,182 @@
+---
+layout: single
+title: "AI Agent 进阶篇｜四年科研计算经验：6条实战干货"
+date: 2026-12-23 00:00:00 +0800
+insight_language: zh
+permalink: /insights/ai-agent-intermediate-zh/
+author_profile: true
+share: true
+excerpt: "六条实战建议和一套完整科研流程，帮助医学与生命科学研究者使用 AI Agent。"
+lang: zh-CN
+social_image: /images/ai-agent-intermediate/zh/00.webp
+---
+<link rel="stylesheet" href="/assets/css/ai-agent-intermediate.css">
+<div class="article-progress" aria-hidden="true"></div><div class="agent-intermediate" id="top" lang="zh-CN"><p class="site-links"><a href="/insights/chinese/">← 返回中文文章</a> · <a href="/insights/ai-agent-intermediate/">English version</a></p>
+<header>
+<p class="series">智能体医药系列 · 进阶篇</p>
+<h1 class="sr-only">AI Agent 进阶篇｜四年科研计算经验：6 条实战干货</h1>
+<p class="mobile-title" aria-hidden="true">AI Agent 进阶篇</p>
+<figure class="cover"><img fetchpriority="high" src="/images/ai-agent-intermediate/zh/00.webp" width="1983" height="793" alt="AI Agent 进阶篇，四年科研计算经验，6条实战干货。科研女生与两位AI小助手。"></figure>
+<div class="reading-info">
+<div class="info"><b>适合谁</b><span>医学、药学、生命科学领域的师生和科研人员，零编程基础也能看懂。</span></div>
+<div class="info"><b>读多久</b><span>约 6–8 分钟。赶时间，先看第一部分的 6 条干货。</span></div>
+</div>
+<div class="keyline">一句话记住：想问题，找 AI 聊天框；要干活，再找 Agent。</div>
+<nav class="nav" aria-label="文章目录">
+<h2>这篇文章怎么读？</h2>
+<div class="toc-grid">
+<div class="toc-row"><div class="toc-label">第一部分</div><div><div class="toc-links"><a href="#tips">01｜6 条实战干货</a></div><p class="toc-desc">少走弯路，选对工具，避免无效科研。</p></div></div>
+<div class="toc-row"><div class="toc-label">第二部分</div><div><div class="toc-links"><a href="#tools">02｜认识 Python 和代码界面</a></div><p class="toc-desc">用自己的电脑整理科研数据。</p></div></div>
+<div class="toc-row"><div class="toc-label">第三部分</div><div><div class="toc-links"><a href="#step03">03｜文献调研</a><a href="#step04">04｜确定问题与调研数据</a><a href="#step05">05｜让 Agent 执行</a><a href="#step06">06｜检查结果，继续推进</a></div><p class="toc-desc">跟着做一个单细胞课题，建立自己的 AI 科研工作流。</p></div></div>
+</div></nav>
+</header>
+<div class="intro">
+<p>上一期，我们学会了让 AI 帮我们做完一件事。这一期，我们试着让 AI 陪我们做完一整个科研项目。</p>
+<p>先说个扎心的对比：同样是用 AI 做科研，有人一个下午整理完几百个文件；有人忙了三个月，最后发现手上的数据根本回答不了自己提的问题。</p>
+<p>四年科研计算下来，我越来越确定一件事：<strong>真正拉开差距的，不是你装了多少工具，而是你怎么用它们。</strong></p>
+<p>这篇不教复杂的编程，不用先学 Linux。我把自己天天在用的 6 条干货，一次全掏出来。</p>
+</div>
+<section id="tips" class="section">
+<p class="section-label">第一部分</p><h2>6 条实战干货（没时间，看这段就够）</h2>
+<article class="tip" id="tip1">
+<h3><span class="tipnum">TIP 1</span>AI 提出的课题越宏大，越要小心</h3>
+<figure class="illustration"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/zh/01.webp" width="1448" height="1086" loading="lazy" alt="先判断课题能不能做：科研人员拆解宏大的计划，一步一步检查可行性。"></figure>
+<p>AI 特别爱出「大主意」。<br>「研究肝癌转移中免疫细胞的动态变化」，听着就高级，刚进实验室的人很容易心动。</p>
+<p>但在这一行待过两三年的人一看就知道：道理说得通，可它需要的数据、实验、经费，可能根本不是你现在能拿到的。</p>
+<p><strong>所以别只问「这个课题能不能做」，要问「我能不能做」。</strong></p>
+<p>我的办法很笨，但很好用：让 AI 把整个方案拆成一步一步，逐条问自己：</p>
+<ul><li>这一步具体怎么做？</li><li>需要哪些数据、方法和实验条件？</li><li>我现有的资源能不能支持？</li><li>做完以后，究竟能回答什么问题？</li></ul>
+<p>任何一个地方听不懂，都继续问。AI 如果始终解释不清楚，就先停下来，找资料或请教有经验的人。</p>
+<p><strong>科研最怕的，是一开始没把问题收住。</strong> 后面 Agent 说什么你就做什么，忙了几个月，才发现数据根本答不上来。</p>
+<blockquote>记住这句：先把课题做小、做实，再一点点扩大。</blockquote>
+</article>
+<article class="tip" id="tip2">
+<h3><span class="tipnum">TIP 2</span>同时开两个 AI，知道什么时候找谁</h3>
+<figure class="illustration"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/zh/02.webp" width="1448" height="1086" loading="lazy" alt="两个 AI，互相检查：一位助手提出方案，另一位独立复核。"></figure>
+<p>这是我平时的工具搭配：</p>
+<div class="table-wrap"><table><thead><tr><th>我要做什么</th><th>我常用的工具</th><th>国内可以尝试的工具</th></tr></thead><tbody><tr><td>讨论、调研、设计方案</td><td>ChatGPT 对话框</td><td>DeepSeek</td></tr><tr><td>补充思路、独立检查</td><td>Claude 对话框</td><td>Kimi</td></tr><tr><td>写代码、运行分析、处理文件</td><td>Codex</td><td>WorkBuddy 或 Kimi Work</td></tr></tbody></table></div>
+<p>一句话记住：<strong>想问题，先找 AI 对话框；要干活，再找 Agent。</strong></p>
+<p>为什么要两个？遇到重要的科研决定，我会让另一个 AI <strong>独立</strong>判断一遍。注意，不把前一个 AI 的结论先喂给它，免得它跟着点头。两个 AI 都赞同，也不代表结论一定正确。</p>
+<p class="note">工具功能及可用地区以各产品官方说明为准，使用自己能够正常访问的平台即可。</p>
+</article>
+<article class="tip" id="tip3">
+<h3><span class="tipnum">TIP 3</span>少打字，多说话</h3>
+<figure class="illustration"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/zh/03.webp" width="1448" height="1086" loading="lazy" alt="少打字，多说话：麦克风语音输入转成清晰的研究笔记。"></figure>
+<p>我平时非常喜欢用语音输入。</p>
+<p>一是快。二是打字容易偷懒，把研究背景、困惑和细节全省了；嘴里一说，反而全带出来了。<strong>而且，讲话本身就是在整理思路。</strong></p>
+<figure class="ui-shot voice"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/zh/04.webp" loading="lazy" alt="ChatGPT 对话输入框旁边的麦克风语音输入按钮"><figcaption>图：点击输入框旁边的麦克风，将讲话转成文字。来源：<a href="https://help.openai.com/en/articles/12168547-voice-dictation-faq" target="_blank" rel="noopener">ChatGPT 官方语音输入说明</a>。也可以用其他 AI 或电脑自带的语音输入。</figcaption></figure>
+<p>当然，口述容易重复、跳跃，也可能识别错专业名词。核对以后，我通常会加一句：</p>
+<blockquote class="prompt"><span class="label">可以这样问 AI</span>我刚才说得有点散，你先帮我整理思路。不明白的地方可以反过来问我，先不要急着给建议。</blockquote>
+<p>这一句，能把一段乱糟糟的口述，变成一份清楚的清单。</p>
+</article>
+<article class="tip" id="tip4">
+<h3><span class="tipnum">TIP 4</span>一个课题，固定一个主要 AI 对话窗口</h3>
+<figure class="illustration"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/zh/05.webp" width="1448" height="1086" loading="lazy" alt="一个课题，一个主窗口：讨论、数据和图表持续在同一对话里流转。"></figure>
+<p>别一有新想法就重新开一个对话框。新窗口往往不知道当前课题的完整背景，你又得从头讲文献、方案和上次做到哪。</p>
+<p>我会把研究背景、文献、项目计划和 Agent 返回的结果，尽量放在同一个主要对话窗口里。AI 能更好地跟上我在做什么，前后的科研思路也更容易连贯。</p>
+<p>如果对话太长，让 AI 总结项目的重要决定、已有结果和下一步，带着这份总结再换新窗口。</p>
+<blockquote>记住这句：一个课题，一个「项目群聊」。</blockquote>
+</article>
+<article class="tip" id="tip5">
+<h3><span class="tipnum">TIP 5</span>别急着收藏 Skill</h3>
+<figure class="illustration"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/zh/06.webp" width="1448" height="1086" loading="lazy" alt="别急着收藏 Skill：先培养稳定的项目操作习惯。"></figure>
+<p>Skill 可以理解成提前整理好的「任务攻略卡」，给 Agent 提供一套操作方法。</p>
+<p>很多人刚接触 Agent，就开始到处收集，收藏夹满满的，课题却还没动。但对进阶阶段，我的建议反过来：<strong>先别忙着学 Skill。</strong></p>
+<p>真正提高效率的是渗透在每个细节里的使用习惯，而不是用了一次别人的攻略，就觉得能把自己的课题做好。</p>
+<p>等你已经形成稳定的研究方法，再考虑封装自己的 Skill。我们在专家篇再谈。</p>
+</article>
+<article class="tip" id="tip6">
+<h3><span class="tipnum">TIP 6</span>先别充值，额度真的不够再花钱</h3>
+<figure class="illustration"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/zh/07.webp" width="1448" height="1086" loading="lazy" alt="额度不够，再考虑付费：先用好已有工具和额度。"></figure>
+<p>没必要一开始就订阅好几个平台。</p>
+<p class="note">Token 可以先理解为模型处理文字等内容的计量单位；平台的使用额度有点像游戏里的体力，两者不完全相同。</p>
+<p>我认识不少做计算的朋友，并没有一下子投入很多钱。把几个好用的平台同时用好，既节约开支，也方便互相检查。</p>
+<p>什么时候需要付费？答案特别简单：<strong>当额度确实卡住了你的科研效率和产出，再考虑升级。</strong></p>
+</article>
+</section>
+<section id="tools" class="section">
+<p class="section-label">第二部分</p><h2>02｜不用学 Linux，但别怕「黑框框」</h2>
+<p>如果你不会编程，可以先认识 Python。</p>
+<p>打个比方：电脑像实验室里新来的学生，你想让它合并三张表格、计算平均值、画图。<strong>Python 就是一种帮你写出电脑能执行的「任务纸条」的语言。</strong> 现在连纸条都不用自己从头写了，用中文把需求说给 AI，让它帮我们写代码。</p>
+<p>先下载 <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">Python</a>，然后选择一个软件就行：</p>
+<ul><li><strong><a href="https://code.visualstudio.com/download" target="_blank" rel="noopener">VS Code</a></strong>：看文件、写代码、运行程序。可以安装微软的 Python 扩展。</li><li><strong><a href="https://cursor.com/download" target="_blank" rel="noopener">Cursor</a></strong>：类似的编程工作台，集成了 AI 助手。</li></ul>
+<p>二选一即可，不需要全装。用自己的 Windows 或 Mac 电脑就可以开始。</p>
+<figure class="ui-shot"><img loading="lazy" decoding="async" src="/images/ai-agent-intermediate/zh/08.png" loading="lazy" alt="VS Code 官方界面，左边文件区、中间编辑区、下方终端"><figcaption>图：VS Code 官方界面，来源：<a href="https://code.visualstudio.com/docs/editing/getting-started/userinterface" target="_blank" rel="noopener">官方使用指南</a>。</figcaption></figure>
+<p>先认识三个地方：</p>
+<div class="table-wrap"><table><thead><tr><th style="width:25%">位置</th><th>怎么用</th></tr></thead><tbody><tr><td><strong>左边：文件区</strong></td><td>打开自己的科研文件夹；右键新建文件、文件夹。</td></tr><tr><td><strong>中间：编辑区</strong></td><td>左边点开哪个文件，这里就显示哪个文件。复制、粘贴、修改、保存，和平时差不多。</td></tr><tr><td><strong>下面：终端</strong></td><td>打开「终端」菜单，输入电脑命令，按回车，查看结果。</td></tr></tbody></table></div>
+<p>不知道命令怎么写？直接问 AI：「我用 Mac，给我一个检查 Python 是否安装的命令。」<strong>弄明白命令的作用，再复制进去。</strong></p>
+<blockquote>中文需求发给 AI 对话框 → 代码放在中间的文件里 → 命令放在下方的终端。</blockquote>
+<p>Cursor 和配置了 AI 服务的 VS Code 还有独立的聊天窗口。有时一条命令就能处理几百个文件，比一个个点击方便得多。</p>
+</section>
+<section id="project" class="section">
+<p class="section-label">第三部分</p><h2>实战，跟着做一个课题</h2>
+<p>用一个例子走一遍：假设我想研究<strong>肝癌转移过程中免疫细胞的变化</strong>。</p>
+<p class="note">免疫细胞可以大致理解为身体里的「巡逻队」；单细胞研究是在单个细胞层面观察数据，而不是只看整块组织的平均值。</p>
+<nav class="steps-overview" aria-label="单细胞项目四个阶段"><a href="#step03">03 文献调研<span>看别人做到哪了</span></a><a href="#step04">04 选题与数据<span>验证能不能做</span></a><a href="#step05">05 Agent 执行<span>写代码、出结果</span></a><a href="#step06">06 结果复核<span>检查并迭代</span></a></nav>
+<article class="step" id="step03">
+<h3><span class="stepnum">03｜</span>实战第一步：先调研，别急着跑分析</h3>
+<p>我先打开 AI 的普通对话窗口，暂时不用 Agent。</p>
+<blockquote class="prompt"><span class="label">可以直接这样问 AI</span>帮我调研近五年肝癌转移与免疫微环境相关的单细胞研究。别人做了什么？使用了什么数据？发现了什么？还有哪些问题没有解决？把重要文献整理成表，附原始链接。如果只能看到摘要，请标出来。</blockquote>
+<p>我习惯让 AI 给我这种表格：</p>
+<div class="table-wrap"><table class="wide template"><thead><tr><th>文献及链接</th><th>年份</th><th>样本及数据</th><th>主要发现</th><th>研究局限</th><th>与课题的关系</th></tr></thead><tbody><tr><td colspan="6">按以上字段整理每一篇文献。</td></tr></tbody></table></div>
+<p>对重要的文章再追问：<strong>结论来自哪张图？是计算预测，还是实验验证？</strong></p>
+<p>然后自己点开 <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed</a> 或期刊原文核对，让另一个 AI 补充遗漏的文献。</p>
+<blockquote>记住这句：先搞清楚「别人做到哪了」，再决定自己做什么。</blockquote>
+</article>
+<article class="step" id="step04">
+<h3><span class="stepnum">04｜</span>实战第二步：确定研究问题，再调查数据</h3>
+<p>经过文献调研，我可能会把课题收小成一句话：<br><strong>肝癌原发灶与转移灶的免疫细胞组成是否存在差异？</strong></p>
+<p class="note">原发灶是最初发生肿瘤的部位；转移灶是肿瘤扩散至其他部位后形成的病灶。</p>
+<p>按照 Tip 1，让 AI 拆解研究方案，自己逐步判断能不能完成。</p>
+<p>随后，让它去 <a href="https://www.ncbi.nlm.nih.gov/geo/" target="_blank" rel="noopener">NCBI GEO</a> 等数据库找合适的数据，并整理成表：</p>
+<div class="table-wrap"><table class="wide template"><thead><tr><th>数据集及链接</th><th>疾病与组织</th><th>患者数</th><th>分组</th><th>能否下载</th><th>是否适用</th></tr></thead><tbody><tr><td colspan="6">按以上字段核对每一个数据集。</td></tr></tbody></table></div>
+<p><strong>AI 找到的数据，一定要自己打开网页检查。</strong></p>
+<p>两个特别容易踩的坑：</p>
+<ul><li>一个患者有几千个细胞，<strong>不代表</strong>几千个独立患者。细胞多，不等于人多。</li><li>原发灶与转移灶如果来自完全不同的研究，就像把两个不同班、不同时间考的试卷放在一起比成绩，可能存在不公平的比较。这叫<strong>批次混杂</strong>。</li></ul>
+<p>找不到适合的数据，就调整研究问题，别硬做。数据确认后，再让 AI 将研究计划保存为一份文件。</p>
+</article>
+<article class="step" id="step05">
+<h3><span class="stepnum">05｜</span>实战第三步：让 Agent 开始干活</h3>
+<p>新建一个项目文件夹，把资料集中在一起。</p>
+<pre aria-label="示例项目文件夹结构">肝癌单细胞项目/
+├── 项目计划.md
+├── 文献/
+├── 数据/
+├── 代码/
+├── 结果/
+└── 进度记录.md</pre>
+<p>下一步，在原来的 AI 对话窗口说：</p>
+<blockquote class="prompt"><span class="label">发给 AI 对话框</span>把我们刚才确定的计划，整理成一段可以直接发给 Agent 的任务指令。先完成数据整理，再开始分析。</blockquote>
+<p>把指令发给 Agent。例如：</p>
+<blockquote class="prompt"><span class="label">发给执行型 Agent</span>阅读项目计划，核对样本及分组，写 Python 代码统计每个样本的细胞数量并作图。保存代码、结果和进度记录，保留原始数据；遇到异常不要擅自删除样本。</blockquote>
+<p>初学者可以先用小型、已经处理好的公开数据或样本信息表练习，不必下载整个原始测序项目。</p>
+<p><strong>一次只完成一个小任务，确认结果以后再继续。</strong></p>
+</article>
+<article class="step" id="step06">
+<h3><span class="stepnum">06｜</span>实战第四步：Agent 做完，再回到 AI 对话框</h3>
+<p>我会将 Agent 刚生成的图表、统计结果和主要分析步骤，发回之前一直讨论课题的 AI 窗口。</p>
+<blockquote class="prompt"><span class="label">发回原来的 AI 对话框</span>这是 Agent 刚才做完的结果。结合我们之前确定的研究问题，检查数据、分组和分析方法。这个结果能说明什么？不能说明什么？下一步应该做什么？</blockquote>
+<p>重要的结果，再请另一个 AI 独立检查。自己也要抽查原始数据、样本数量、分组和代码。</p>
+<p>整个过程是：</p>
+<div class="flow" role="img" aria-label="与AI讨论，生成任务指令，让Agent执行，再回到原窗口检查结果、讨论、修改并重复。"><div class="flow-track"><div class="flow-box">与 AI 讨论</div><div class="flow-arrow">→</div><div class="flow-box">生成任务指令</div><div class="flow-arrow">→</div><div class="flow-box action">Agent 执行</div></div><div class="flow-back">↶ 回到原来的 AI 窗口：检查结果、讨论、修改，再继续</div></div>
+<p>遇到报错，把<strong>完整报错</strong>发给 AI，问清楚原因，不要随意修改原始数据。</p>
+<p>三件小事别忘：</p>
+<ul><li>涉及患者信息、未公开研究资料时，先确认所在机构允许使用哪些 AI 服务。<strong>桌面 Agent 并不意味着数据一定只在自己电脑上处理。</strong></li><li>最后，让 Agent 更新项目进度。以后即使换了一个 AI，也可以从项目文件夹继续。</li><li>换 AI 不可怕，可怕的是没有留下记录。</li></ul>
+</article>
+</section>
+<section class="closing" id="summary"><h2>最后，把这篇缩成三句话</h2>
+<ol><li><strong>想问题找聊天框，干活找 Agent，检查再回聊天框。</strong></li><li><strong>课题先做小做实，数据自己亲眼看一遍。</strong></li><li><strong>习惯比工具重要，记录比记忆重要。</strong></li></ol>
+<p>这就是我平时使用 AI 做科研的方式。进阶阶段不需要背很多代码，也不需要收藏一堆工具。</p>
+<p style="margin-bottom:0"><strong>能围绕一个课题持续地思考、执行、检查和迭代，比什么都重要。</strong></p></section>
+<footer class="references">
+<h2>参考资料与延伸阅读</h2>
+<ul>
+<li><a href="https://code.visualstudio.com/docs/editing/getting-started/userinterface" target="_blank" rel="noopener">VS Code 官方界面指南</a>；<a href="https://code.visualstudio.com/docs/python/python-tutorial" target="_blank" rel="noopener">Python 运行指南</a>。</li>
+<li><a href="https://help.openai.com/en/articles/12168547-voice-dictation-faq" target="_blank" rel="noopener">ChatGPT 官方语音输入说明</a>。</li>
+<li>Heumos 等，<a href="https://www.nature.com/articles/s41576-023-00586-w" target="_blank" rel="noopener">Best practices for single-cell analysis across modalities</a>，Nature Reviews Genetics (2023)。</li>
+<li><a href="https://www.sc-best-practices.org/conditions/differential-gene-expression/" target="_blank" rel="noopener">Single-cell best practices：差异表达分析</a>。</li>
+</ul>
+<p>本文单细胞案例为教学设想，不代表已经完成的科研分析。七张卡通插图为本系列创作的配图。</p>
+<p><a href="#top">返回顶部</a></p>
+</footer>
+<a class="back-top" href="#top">↑ 返回顶部</a></div><script>(function(){const bar=document.querySelector('.article-progress'),article=document.querySelector('.agent-intermediate');if(!bar||!article)return;let scheduled=false;function update(){const r=article.getBoundingClientRect(),total=Math.max(1,article.offsetHeight-innerHeight),progress=Math.max(0,Math.min(1,-r.top/total));bar.style.transform='scaleX('+progress+')';scheduled=false}addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(update)}},{passive:true});addEventListener('resize',update);update();const links=[...document.querySelectorAll('.agent-intermediate .nav a[href^="#"]')];const sections=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);if('IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('is-active',a.getAttribute('href')==='#'+entry.target.id))}}},{rootMargin:'-15% 0px -70% 0px'});sections.forEach(s=>observer.observe(s))}})();</script>
